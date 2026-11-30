@@ -1,6 +1,12 @@
 # ENSOLens Delivery Status
 
-Updated: 2026-11-27 (Asia/Shanghai)
+Updated: 2026-11-30 (Asia/Shanghai)
+
+## Winter reading and regional interpretation — November 30
+
+- Owner approved the three-page update and release. GitHub master re-fetched at `940da5e`, clean starting tree; no incoming changes. Background primary-source browser checks confirmed monthly/seasonal discussions still headed November 19. Preserved extracts in public/references/winter-reading-2026-11-30.txt; scheduled November 30 monthly publication is not presented as confirmed. Earlier source review found weekly latest still November 18 and healthy production feeds, without establishing a newer observation or ingestion defect.
+- Added December versus DJF Great Lakes precipitation comparison, matching forecast/outcome workflow, conditional polar-vortex/SSW/AO/NAO explanation and Northwest region/decision reading. Only these three materially edited pages advance editorial/sitemap dates. Existing representative images, saved November19 maps, source captions and search title experiment retained. No extra article, feed, dependency or recurring publishing obligation.
+- Independent interpretation/code review checked saved extracts and visually inspected the saved precipitation map; no blocking scientific error found. Corrected its findings on old section/date/link acceptance expectations and shortened repeated regional prose. Review did not repeat fresh source research or browser QA. Types passed (82 files, zero errors/warnings, two pre-existing hints), 26 tests and static image checks passed; local build and focused Chrome checks passed all three pages at 1440×1000, 390×1000 and 320×1000 CSS px (new sections, internal anchor destinations, decoded images, no page overflow). Inspected desktop monthly comparison and mobile jet/Northwest screenshots. Application checkpoint follows; full release gate and production verification pending.
 
 ## Status answer, historical lookup and DWR reading — November 27
 

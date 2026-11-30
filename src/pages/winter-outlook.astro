@@ -8,9 +8,9 @@ const maps = [
 ---
 <Layout title="U.S. Winter Outlook 2026–27" active="winter" description="NOAA CPC's November 19 outlook for December 2026–February 2027: dated temperature and precipitation maps, regional interpretation, equal chances and snowfall limits.">
   <div class="page-shell subpage lifecycle-page">
-    <div class="page-intro"><div><span class="eyebrow">CPC ISSUE NOVEMBER 19, 2026 · REVIEWED NOVEMBER 21</span><h1>U.S. winter<br /><span>2026–27.</span></h1><p>December 2026–February 2027: the temperature and precipitation outlook, region by region.</p></div></div>
+    <div class="page-intro"><div><span class="eyebrow">CPC ISSUE NOVEMBER 19, 2026 · CONTENT UPDATED NOVEMBER 30</span><h1>U.S. winter<br /><span>2026–27.</span></h1><p>December 2026–February 2027: the temperature and precipitation outlook, region by region.</p></div></div>
     <div class="content-notice"><Info size={18} /><div><strong>A dated outlook, not a storm forecast.</strong><p>The maps and interpretation below preserve the November 19, 2026 issue for DJF 2026–27. They are reviewed manually and do not update with the dashboard's ENSO feed. The next scheduled seasonal outlook is December 17, 2026; check the <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/">current CPC outlook</a> after that release for subsequent revisions.</p></div></div>
-    <nav class="winter-contents" aria-label="Winter outlook topics"><a href="#winter-maps-heading">Saved maps</a> · <a href="#november-changes-heading">What changed in November?</a> · <a href="#regional-heading">Regional reading</a> · <a href="#probability-examples-heading">Probability examples</a> · <a href="#forecast-horizon-heading">Choose a forecast horizon</a> · <a href="#mjo-enso-heading">MJO and ENSO</a></nav>
+    <nav class="winter-contents" aria-label="Winter outlook topics"><a href="#winter-maps-heading">Saved maps</a> · <a href="#november-changes-heading">What changed in November?</a> · <a href="#regional-heading">Regional reading</a> · <a href="#probability-examples-heading">Probability examples</a> · <a href="#forecast-horizon-heading">Choose a forecast horizon</a> · <a href="#mjo-enso-heading">MJO and ENSO</a> · <a href="#monthly-seasonal-heading">December vs DJF</a> · <a href="#winter-verification-heading">Check the outcome</a></nav>
     <section class="lifecycle-section" aria-labelledby="winter-maps-heading">
       <h2 id="winter-maps-heading">Two maps. Different questions.</h2>
       <p class="body-copy">Temperature refers to the three-month average; precipitation refers to the three-month total. Both compare with the 1991–2020 climate reference period. Neither map predicts the timing of individual storms or cold spells.</p>
@@ -31,6 +31,25 @@ const maps = [
       <p class="body-copy">CPC's November 19, 2026 discussion explicitly increases the odds of above-normal precipitation for California, the Desert Southwest and the East Coast compared with its October 15 issue. This compares two forecasts for the same DJF winter, not November weather with December weather. It is a forecast revision, not evidence that the extra rain has already fallen.</p>
       <div class="regional-grid"><article><h3>California and the Southwest</h3><p>The wet tilt strengthened. This remains a probability for the three-month precipitation total, not a Sierra snowfall forecast or a prediction of individual atmospheric rivers.</p></article><article><h3>East Coast and Southeast</h3><p>Wetter odds increased along the East Coast. Drought relief is possible, but rainfall must reach depleted soil and water stores; a wet category is not a flood probability.</p></article><article><h3>Read the Northwest locally</h3><p>Southwestern Oregon favors wetter conditions while Washington and northern Oregon show equal chances for precipitation. The northern Rockies favor drier conditions. A single “dry Northwest” label loses this distinction.</p></article></div>
       <p class="body-copy">The temperature map favors warmth across the northern two-thirds of the contiguous U.S.; parts of the Southeast favor near-normal temperatures and parts of the Southwest have equal chances. A warm seasonal average still allows cold spells. <a href="/references/winter-update-2026-11-21.txt">Dated source record and saved-map checksums</a>.</p>
+    </section>
+    <section class="lifecycle-section" aria-labelledby="monthly-seasonal-heading">
+      <h2 id="monthly-seasonal-heading">Can December and the whole winter have different outlooks?</h2>
+      <p class="body-copy">Yes. A December forecast covers one month; DJF combines December, January and February. A category favored for one month need not be favored for the three-month average or total. Compare these two CPC discussions, both issued November 19, 2026, using the 1991–2020 reference period:</p>
+      <div class="regional-grid">
+        <article><h3>Great Lakes precipitation: December</h3><p>The monthly discussion gives equal chances for the Great Lakes and Midwest because forecast tools disagree. EC leaves above-, near- and below-normal totals unfavored; it does not predict a normal month.</p></article>
+        <article><h3>Great Lakes precipitation: DJF</h3><p>The seasonal discussion favors below-normal precipitation for parts of the Great Lakes. This covers a different period and does not assert that each of the three months will be dry.</p></article>
+      </div>
+      <p class="body-copy">Do not infer a January–February forecast by subtracting these category probabilities. They describe separate distributions with different reference totals, not amounts that can be subtracted. First match the location on each map; “parts of the Great Lakes” is not a forecast for every lake or watershed.</p>
+      <p class="body-copy">This is a preserved November 19 teaching comparison, checked November 30, not a continuously updated monthly outlook. The monthly discussion scheduled an update for November 30; the page still displayed its November 19 issue when checked. Read the issue header on the <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html">rolling monthly discussion</a> and compare it with the <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus05.html">seasonal discussion</a> for subsequent changes. <a href="/references/winter-reading-2026-11-30.txt">Source extracts and scope</a>.</p>
+    </section>
+    <section class="lifecycle-section" aria-labelledby="winter-verification-heading">
+      <h2 id="winter-verification-heading">How should you check a winter outlook once the season begins?</h2>
+      <div class="regional-grid">
+        <article><h3>1. Keep the original forecast</h3><p>Save its issue, target, location, variable and probabilities. A later forecast can use more recent information; evaluate each issue separately rather than replacing the original prediction.</p></article>
+        <article><h3>2. Match the observation</h3><p>Compare December mean temperature with a December outlook, or DJF accumulated precipitation with a DJF outlook, using the same location and reference period. Snowfall, SWE and storm counts answer different questions.</p></article>
+        <article><h3>3. Separate progress from verdict</h3><p>A cold week or a dry December describes part of winter. The full DJF outcome is only available after February and data checks. Even then, one season cannot establish whether probability forecasts are well calibrated; that requires many comparable cases.</p></article>
+      </div>
+      <p class="body-copy">For example, a wet January storm can occur in a season whose final total falls in the below-normal category. It neither verifies nor disproves the whole outlook by itself. For decisions during the season, combine observations with the <a href="#forecast-horizon-heading">shorter forecast window</a>. For why a mild seasonal tilt still permits cold outbreaks, read <a href="/learn/enso-jet-stream-teleconnections/#section-5">ENSO, the polar vortex and blocking</a>.</p>
     </section>
     <section class="regional-section" aria-labelledby="regional-heading">
       <span class="eyebrow">DJF 2026–27 · NOVEMBER ISSUE</span><h2 id="regional-heading">A regional lens</h2>
@@ -77,7 +96,7 @@ const maps = [
 <style>
   .winter-contents { line-height:2; margin:24px 0; }
   .winter-contents a { color:var(--green); }
-  #november-changes-heading,#winter-maps-heading,#regional-heading { scroll-margin-top:110px; }
+  #monthly-seasonal-heading,#winter-verification-heading,#november-changes-heading,#winter-maps-heading,#regional-heading { scroll-margin-top:110px; }
   #probability-examples-heading, #seasonal-lead-example, #forecast-horizon-heading, #winter-variability-heading, #mjo-enso-heading { scroll-margin-top: 100px; }
   .outlook-maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 24px; }
   figure { margin: 0; min-width: 0; }

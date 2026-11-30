@@ -1,0 +1,41 @@
+ENSOLens winter reading source record
+Checked: November 30, 2026 (Asia/Shanghai), using background in-app browser.
+Scope: additions to winter outlook, jet-stream guide and Northwest winter guide.
+This is a preserved teaching example, not a new live feed or current local forecast.
+
+1. CPC monthly discussion
+https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html
+Actual header at check: 830 AM EST Thu Nov 19 2026.
+Target: December 2026. Reference: 1991–2020.
+Exact relevant extracts (line wraps normalized):
+"An unusual November sudden stratospheric warming (SSW) was observed, as the polar vortex was displaced."
+"Dynamical models, including the GEFS and ECMWF, indicate potential coupling of the stratosphere and the troposphere and forecast a possible negative Arctic Oscillation (AO) in the next couple weeks."
+"However, dynamical models such as the ECMWF predict only modest cooling of the southeastern CONUS in early December, possibly due to currently relatively warmer than average arctic temperatures."
+"EC is indicated over the Great Lakes region and Midwest, where tools are inconsistent and uncertainty is greater."
+"An updated monthly outlook... for Dec will be issued on Mon November 30 2026"
+Observation/report: source reports SSW/displacement. Conditional forecast: possible coupling, AO and cooling. Neither establishes a local future cold outbreak or observed December result. Scheduled Nov30 update was not confirmed published: actual header remained Nov19. Keep this example dated even after the rolling URL changes.
+
+2. CPC seasonal discussion
+https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus05.html
+Actual header: 830 AM EST Thu Nov 19 2026. Rechecked Nov30.
+Target used: DJF 2026–27. Reference: 1991–2020.
+"The DJF Precipitation Outlook depicts an increased chance of above-normal precipitation for southwestern Oregon, California, the Southwest, Central to Southern Great Plains, Southeast, Mid-Atlantic, and much of the Northeast."
+"Below-normal precipitation is more likely for parts of the Great Lakes, Northern High Plains, Northern Rockies, and Mainland Alaska."
+"The primary source of uncertainty in the temperature outlook is how much high latitude blocking prevails this winter."
+"A -NAO would tend to result in below-normal temperatures across the Southeast but there is high uncertainty on the NAO phase through the 2026-27 winter."
+"Within any given valid period observations and short and medium range forecasts should be consulted."
+Next seasonal issue scheduled December17; a schedule is not publication evidence.
+Saved map checks: see /references/winter-update-2026-11-21.txt and /images/outlooks/2026-11/djf-{temperature,precipitation}.gif. Washington/northern Oregon precipitation EC is a reading of these preserved maps, not a new monthly claim. Regional boundaries are approximate; do not apply one category to every state/basin.
+
+3. NWS polar vortex explanation
+https://www.weather.gov/safety/cold-polar-vortex
+No publication date displayed; checked Nov30.
+"The polar vortex is a large area of low pressure and cold air surrounding both of the Earth’s poles."
+"It is also not a feature that exists at the Earth’s surface."
+Source describes cold-air outbreaks and directs readers to local forecasts. General polar-vortex description is not a formal major-SSW classification or attribution of every cold spell. The CPC November wording is quoted without independently diagnosing a major SSW.
+
+Editorial interpretation:
+- Monthly vs seasonal comparison: Great Lakes December EC versus DJF dry favored in parts; different periods, not a same-target forecast revision. No percentages read off an uninspected monthly map. Do not subtract category odds to infer Jan–Feb.
+- Matching verification requires issue/target/location/variable/reference. A single storm or partial month is not the full DJF outcome; a probabilistic forecast requires many comparable cases for calibration assessment.
+- Existing representative maps/diagrams/location photo remain relevant; no new image or image-rights change. Preserved issue/map captions remain Nov19/savedNov21.
+- Adds no daily update obligation, new data ingestion, new page, local snow total or traffic claim.

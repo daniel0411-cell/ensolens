@@ -51,17 +51,17 @@ for (const path of paths) {
   if (path === '/learn/enso-model-plumes-and-probabilities/') { assert.ok($('main').text().includes('not a calibrated probability')); assert.equal($('.sources a[href="https://forecast.ccsr.columbia.edu/forecasts/enso/methodology"]').length, 1); }
   if (path.startsWith('/learn/') && path !== '/learn/') {
     assert.equal($('h1').length, 1);
-    assert.equal($('.guide-section').length, ({ '/learn/el-nino-and-drought-recovery/': 8, '/learn/enso-model-plumes-and-probabilities/': 7, '/learn/kelvin-waves-and-enso/': 5, '/learn/nino-regions-explained/': 5, '/learn/climate-normals-and-anomalies/': 5 }[path] ?? 4));
+    assert.equal($('.guide-section').length, ({ '/learn/enso-jet-stream-teleconnections/': 5, '/learn/el-nino-and-drought-recovery/': 8, '/learn/enso-model-plumes-and-probabilities/': 7, '/learn/kelvin-waves-and-enso/': 5, '/learn/nino-regions-explained/': 5, '/learn/climate-normals-and-anomalies/': 5 }[path] ?? 4));
     assert.equal($('.checklist li').length, 3);
     const article = JSON.parse($('script[type="application/ld+json"]').last().text());
     assert.equal(article['@type'], 'Article');
     assert.equal(article.headline, $('h1').text());
     assert.equal(article.datePublished, '2026-11-12');
-    assert.equal(article.dateModified, path === '/learn/enso-model-plumes-and-probabilities/' ? '2026-11-25' : ['/learn/kelvin-waves-and-enso/', '/learn/nino-regions-explained/', '/learn/climate-normals-and-anomalies/', '/learn/el-nino-and-drought-recovery/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-23' : '2026-11-17');
+    assert.equal(article.dateModified, path === '/learn/enso-jet-stream-teleconnections/' ? '2026-11-30' : path === '/learn/enso-model-plumes-and-probabilities/' ? '2026-11-25' : ['/learn/kelvin-waves-and-enso/', '/learn/nino-regions-explained/', '/learn/climate-normals-and-anomalies/', '/learn/el-nino-and-drought-recovery/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-23' : '2026-11-17');
     assert.equal($('.decision-card h2').length, 1);
     assert.ok($('.decision-card p').text().length > 100);
     assert.equal($('.teaching-figure, .teaching-transcript').length, 1);
-    assert.equal($('.section-evidence').length, ({ '/learn/el-nino-and-drought-recovery/': 8, '/learn/enso-model-plumes-and-probabilities/': 7, '/learn/kelvin-waves-and-enso/': 5, '/learn/nino-regions-explained/': 5, '/learn/climate-normals-and-anomalies/': 5 }[path] ?? 4));
+    assert.equal($('.section-evidence').length, ({ '/learn/enso-jet-stream-teleconnections/': 5, '/learn/el-nino-and-drought-recovery/': 8, '/learn/enso-model-plumes-and-probabilities/': 7, '/learn/kelvin-waves-and-enso/': 5, '/learn/nino-regions-explained/': 5, '/learn/climate-normals-and-anomalies/': 5 }[path] ?? 4));
     for(const a of $('.section-evidence a').toArray()) assert.equal($($(a).attr('href')).length,1);
     assert.equal(article.url, host + path);
     assert.deepEqual(article.citation, $('.sources a').toArray().map(el => $(el).attr('href')));
@@ -77,10 +77,10 @@ for (const path of paths) {
   }
   if (path === '/impacts/' || path === '/impacts/pacific-northwest-winter/' || path === '/forecast/enso-neutral/') {
     assert.equal($('h1').length, 1);
-    assert.match($('.eyebrow').first().text(), path === '/forecast/enso-neutral/' ? /NOVEMBER 17, 2026/ : /NOVEMBER 21, 2026/);
+    assert.match($('.eyebrow').first().text(), path === '/forecast/enso-neutral/' ? /NOVEMBER 17, 2026/ : path === '/impacts/pacific-northwest-winter/' ? /NOVEMBER 30, 2026/ : /NOVEMBER 21, 2026/);
     for (const element of $('main a[href^="/"]').toArray()) {
       const target = $(element).attr('href').split('#')[0];
-      assert.ok(paths.includes(target) || target.startsWith('/images/'), path + ' has an unknown internal destination: ' + target);
+      assert.ok(paths.includes(target) || target.startsWith('/images/') || target === '/references/winter-reading-2026-11-30.txt', path + ' has an unknown internal destination: ' + target);
     }
     for (const element of $('main img').toArray()) {
       const asset = await request($(element).attr('src'));
@@ -89,6 +89,7 @@ for (const path of paths) {
     }
   }
   if (path === '/impacts/pacific-northwest-winter/') {
+    assert.equal($('#northwest-regions-heading').length, 1);
     assert.equal($('picture source[type="image/webp"]').length,1);
     for (const width of [700,1400]) {
       const asset = await request('/images/guides/northwest-snow-usfs-'+width+'.webp');
@@ -190,6 +191,7 @@ for (const path of paths) {
   if (path === '/impacts/') assert.equal($('#current-winter-heading').length, 1);
   if (path === '/impacts/pacific-northwest-winter/') assert.equal($('#northwest-outlook-heading').length, 1);
   if (path === '/winter-outlook/') {
+    for (const id of ['monthly-seasonal-heading','winter-verification-heading']) assert.equal($('#' + id).length, 1);
     assert.equal($('#november-changes-heading').length, 1);
     assert.match($('.eyebrow').first().text(), /CPC ISSUE NOVEMBER 19, 2026/);
     assert.equal($('.outlook-maps img[src^="/images/outlooks/2026-11/"]').length, 2);
@@ -270,9 +272,9 @@ for (const entry of sitemapXml('url').toArray()) {
     assert.ok(modified <= editorialToday, 'Sitemap dates must not be in the future (Asia/Shanghai)');
   }
 }
-for (const path of ['/learn/enso-model-plumes-and-probabilities/', '/', '/forecast/', '/forecast/when-will-it-end/', '/faq/', '/historical/', '/winter-outlook/', '/impacts/', '/impacts/california-snow-vs-rain/', '/impacts/pacific-northwest-winter/', '/forecast/enso-neutral/', '/methodology/']) {
+for (const path of ['/learn/enso-jet-stream-teleconnections/', '/learn/enso-model-plumes-and-probabilities/', '/', '/forecast/', '/forecast/when-will-it-end/', '/faq/', '/historical/', '/winter-outlook/', '/impacts/', '/impacts/california-snow-vs-rain/', '/impacts/pacific-northwest-winter/', '/forecast/enso-neutral/', '/methodology/']) {
   const entry = sitemapXml('url').filter((_, element) => sitemapXml(element).find('loc').text() === host + path);
-  const expected = ['/','/faq/','/forecast/','/historical/','/impacts/california-snow-vs-rain/'].includes(path) ? '2026-11-27' : ['/forecast/when-will-it-end/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-25' : ['/winter-outlook/', '/impacts/california-snow-vs-rain/', '/impacts/pacific-northwest-winter/', '/learn/kelvin-waves-and-enso/', '/learn/nino-regions-explained/', '/learn/climate-normals-and-anomalies/', '/learn/el-nino-and-drought-recovery/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-23' : ['/faq/','/historical/','/forecast/','/winter-outlook/','/impacts/','/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-11-21' : ['/historical/','/methodology/','/impacts/california-snow-vs-rain/'].includes(path) ? '2026-11-19' : ['/impacts/','/forecast/enso-neutral/','/winter-outlook/','/forecast/','/methodology/'].includes(path) ? '2026-11-17' : ['/faq/','/historical/','/forecast/when-will-it-end/','/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-11-13' : '2026-11-12';
+  const expected = ['/winter-outlook/','/impacts/pacific-northwest-winter/','/learn/enso-jet-stream-teleconnections/'].includes(path) ? '2026-11-30' : ['/','/faq/','/forecast/','/historical/','/impacts/california-snow-vs-rain/'].includes(path) ? '2026-11-27' : ['/forecast/when-will-it-end/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-25' : ['/winter-outlook/', '/impacts/california-snow-vs-rain/', '/impacts/pacific-northwest-winter/', '/learn/kelvin-waves-and-enso/', '/learn/nino-regions-explained/', '/learn/climate-normals-and-anomalies/', '/learn/el-nino-and-drought-recovery/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-23' : ['/faq/','/historical/','/forecast/','/winter-outlook/','/impacts/','/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-11-21' : ['/historical/','/methodology/','/impacts/california-snow-vs-rain/'].includes(path) ? '2026-11-19' : ['/impacts/','/forecast/enso-neutral/','/winter-outlook/','/forecast/','/methodology/'].includes(path) ? '2026-11-17' : ['/faq/','/historical/','/forecast/when-will-it-end/','/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-11-13' : '2026-11-12';
   assert.equal(entry.find('lastmod').text(), expected);
 }
 const missing = await request('/missing-page-check/');

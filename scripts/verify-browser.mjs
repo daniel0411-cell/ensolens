@@ -193,7 +193,7 @@ try {
       if (path.startsWith('/learn/')) {
         assert.equal(await page.locator('h1').count(), 1);
         if (path !== '/learn/') {
-          assert.equal(await page.locator('.guide-section').count(), ({ '/learn/el-nino-and-drought-recovery/': 8, '/learn/enso-model-plumes-and-probabilities/': 7, '/learn/kelvin-waves-and-enso/': 5, '/learn/nino-regions-explained/': 5, '/learn/climate-normals-and-anomalies/': 5 }[path] ?? 4));
+          assert.equal(await page.locator('.guide-section').count(), ({ '/learn/enso-jet-stream-teleconnections/': 5, '/learn/el-nino-and-drought-recovery/': 8, '/learn/enso-model-plumes-and-probabilities/': 7, '/learn/kelvin-waves-and-enso/': 5, '/learn/nino-regions-explained/': 5, '/learn/climate-normals-and-anomalies/': 5 }[path] ?? 4));
           assert.equal(await page.locator('.teaching-figure, .teaching-transcript').count(),1);
           if(width===390) for(const region of await page.locator('.teaching-figure .diagram-scroll, .teaching-figure .teaching-table').all()) {
             if (await region.evaluate(el=>el.scrollWidth>el.clientWidth+1)) {

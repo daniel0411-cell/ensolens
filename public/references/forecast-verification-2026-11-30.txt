@@ -1,0 +1,41 @@
+Forecast verification reading — checked November 30, 2026
+
+Scope: enduring method explanation, not a new forecast or skill measurement.
+Research: background in-app browser search, then direct CPC page inspection.
+
+Primary source:
+https://www.cpc.ncep.noaa.gov/products/verification/summary/index.php
+https://www.cpc.ncep.noaa.gov/products/verification/summary/index.php?page=tutorial
+Observed November 30, 2026. No reliable tutorial publication date established;
+the legacy template footer says December 12, 2005, not a dated new issue.
+
+Focused visible excerpts:
+"Verification of forecasts involves comparing the skill of previously made
+forecasts to what was actually observed. Skill is a relative measure of
+forecast performance."
+"This tool enables users to select sub-sets of (aggregate) forecasts and
+perform various statistical calculations to provide objective metrics on
+the skill of the forecasts."
+Expanded RPSS explanation:
+"The Ranked Probability Skill Score (RPSS) measures the improvement of the
+multi-category forecast relative to a reference forecast (the sample
+climatology)."
+
+Observed tool scope: temperature or precipitation; 6–10 day, 8–14 day,
+monthly, monthly updated or seasonal. Those regional outlook verifications
+are not validation scores for CPC's ENSO phase probability table. No score
+or current data plot was copied or independently recalculated.
+
+Original teaching explanation:
+A hypothetical 70% El Niño forecast leaves 30% for the other two phases
+combined. Reliability compares assigned probabilities with outcome
+frequencies over many comparable forecasts, allowing sampling uncertainty;
+it does not require exactly seven outcomes in each ten cases. This is a
+definition/arithmetic example, not a CPC forecast, hindcast or observed
+success rate. Keep target, lead, index, product and data vintage consistent;
+overlapping target seasons are related rather than independent cases.
+Calibration alone does not show improvement over a reference forecast.
+One case can receive a score but cannot establish long-run calibration.
+
+Publication scope: forecast explanation and question-based regional links;
+no new verification feed, current-weather claim or routine manual workload.

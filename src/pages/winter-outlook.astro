@@ -1,4 +1,5 @@
 ---
+import TopicNav from '../components/TopicNav.astro';
 import Layout from '../layouts/Layout.astro';
 import { ArrowUpRight, Thermometer, CloudRain, Snowflake, Info } from '@lucide/astro';
 const maps = [
@@ -10,7 +11,16 @@ const maps = [
   <div class="page-shell subpage lifecycle-page">
     <div class="page-intro"><div><span class="eyebrow">CPC ISSUE NOVEMBER 19, 2026 · CONTENT UPDATED NOVEMBER 30</span><h1>U.S. winter<br /><span>2026–27.</span></h1><p>December 2026–February 2027: the temperature and precipitation outlook, region by region.</p></div></div>
     <div class="content-notice"><Info size={18} /><div><strong>A dated outlook, not a storm forecast.</strong><p>The maps and interpretation below preserve the November 19, 2026 issue for DJF 2026–27. They are reviewed manually and do not update with the dashboard's ENSO feed. The next scheduled seasonal outlook is December 17, 2026; check the <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/">current CPC outlook</a> after that release for subsequent revisions.</p></div></div>
-    <nav class="winter-contents" aria-label="Winter outlook topics"><a href="#winter-maps-heading">Saved maps</a> · <a href="#november-changes-heading">What changed in November?</a> · <a href="#regional-heading">Regional reading</a> · <a href="#probability-examples-heading">Probability examples</a> · <a href="#forecast-horizon-heading">Choose a forecast horizon</a> · <a href="#mjo-enso-heading">MJO and ENSO</a> · <a href="#monthly-seasonal-heading">December vs DJF</a> · <a href="#winter-verification-heading">Check the outcome</a></nav>
+    <TopicNav label="Winter outlook topics" links={[
+      { href:'#winter-maps-heading', text:'Saved maps' },
+      { href:'#november-changes-heading', text:'November changes' },
+      { href:'#regional-heading', text:'Regional reading' },
+      { href:'#probability-examples-heading', text:'Probability examples' },
+      { href:'#forecast-horizon-heading', text:'Choose a forecast horizon' },
+      { href:'#mjo-enso-heading', text:'MJO and ENSO' },
+      { href:'#monthly-seasonal-heading', text:'December vs DJF' },
+      { href:'#winter-verification-heading', text:'Check the outcome' },
+    ]} />
     <section class="lifecycle-section" aria-labelledby="winter-maps-heading">
       <h2 id="winter-maps-heading">Two maps. Different questions.</h2>
       <p class="body-copy">Temperature refers to the three-month average; precipitation refers to the three-month total. Both compare with the 1991–2020 climate reference period. Neither map predicts the timing of individual storms or cold spells.</p>
@@ -94,8 +104,6 @@ const maps = [
   </div>
 </Layout>
 <style>
-  .winter-contents { line-height:2; margin:24px 0; }
-  .winter-contents a { color:var(--green); }
   #monthly-seasonal-heading,#winter-verification-heading,#november-changes-heading,#winter-maps-heading,#regional-heading { scroll-margin-top:110px; }
   #probability-examples-heading, #seasonal-lead-example, #forecast-horizon-heading, #winter-variability-heading, #mjo-enso-heading { scroll-margin-top: 100px; }
   .outlook-maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 24px; }

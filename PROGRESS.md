@@ -2,6 +2,12 @@
 
 Updated: 2026-11-30 (Asia/Shanghai)
 
+## Forecast reliability and question navigation — November 30
+
+- Owner approved recommended items 1, 2 and 4 with direct deployment. Started clean at `0d67ab4`; fetched GitHub master with no incoming changes. Verified CPC's regional verification tutorial in the background browser; preserved focused extracts and limits in `public/references/forecast-verification-2026-11-30.txt`.
+- Forecast now distinguishes probability, calibration and skill using a clearly hypothetical 70% example; explicitly excludes regional verification scores as evidence for ENSO phase accuracy. Replaced its short repeated planning checklist with this explanation, retaining the `forecast-use-heading` anchor. Regional index adds four question-based destinations for rainfall, city snow, snow-water storage and drought recovery, linking existing explanations.
+- Added reusable native topic navigation to forecast, winter, California and Northwest pages, with keyboard links, 44px touch heights and wrapping mobile layout. Existing substantive dates remain for navigation-only edits; only forecast and impacts dates advance to November 30. Search titles/descriptions, original scientific products and representative images retained. No new page, dependency, verification feed or recurring editorial obligation. Independent read-only interpretation/code review found no actionable blockers. It checked the current diff, navigation component/tests, saved CPC source record, retained anchor and date boundaries; it did not repeat source research, run tests or inspect rendered pages. Local types passed (84 files, zero errors/warnings, two existing hints), all 26 tests, nineteen registered image assets and build passed. Full browser release gate and live release results pending.
+
 ## Winter reading and regional interpretation — November 30
 
 - Owner approved the three-page update and release. GitHub master re-fetched at `940da5e`, clean starting tree; no incoming changes. Background primary-source browser checks confirmed monthly/seasonal discussions still headed November 19. Preserved extracts in public/references/winter-reading-2026-11-30.txt; scheduled November 30 monthly publication is not presented as confirmed. Earlier source review found weekly latest still November 18 and healthy production feeds, without establishing a newer observation or ingestion defect.

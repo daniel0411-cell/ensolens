@@ -1,3 +1,4 @@
+import { verifyTopicNavigation } from './verify-topic-navigation.mjs';
 import { verifyPageImages } from './image-browser-checks.mjs';
 import assert from 'node:assert/strict';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
@@ -53,6 +54,7 @@ try {
   console.log('PASS RSS: real XML parsing, response headers and item count');
   await verifySharedUI(browser, base, output);
   await verifyReadingUpdates(browser, base, output);
+  await verifyTopicNavigation(browser, base, output);
   for (const width of [1440, 390]) {
     const context = await browser.newContext({ viewport: { width, height: 1000 }, deviceScaleFactor: 1, acceptDownloads: true, reducedMotion: 'reduce' });
     const page = await context.newPage();

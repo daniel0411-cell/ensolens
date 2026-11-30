@@ -5,7 +5,18 @@ import { ArrowUpRight, CloudRain, Snowflake, Thermometer } from '@lucide/astro';
 ---
 <Layout title="El Niño & La Niña U.S. Winter Impacts: Regional Guides" active="winter" description="Understand broad El Niño and La Niña U.S. winter tendencies, then compare California rain and snow, Pacific Northwest snowpack and the dated CPC winter outlook.">
   <div class="page-shell subpage lifecycle-page">
-    <div class="page-intro"><div><span class="eyebrow">REGIONAL ENSO GUIDES · REVIEWED NOVEMBER 21, 2026</span><h1>El Niño &amp; La Niña<br /><span>U.S. winter impacts.</span></h1><p>ENSO shifts broad seasonal odds, not a local forecast. Start with a regional tendency, then check the season, elevation and official forecast that matter to your decision.</p></div></div>
+    <div class="page-intro"><div><span class="eyebrow">REGIONAL ENSO GUIDES · UPDATED NOVEMBER 30, 2026</span><h1>El Niño &amp; La Niña<br /><span>U.S. winter impacts.</span></h1><p>ENSO shifts broad seasonal odds, not a local forecast. Start with a regional tendency, then check the season, elevation and official forecast that matter to your decision.</p></div></div>
+    <section class="lifecycle-section question-paths" aria-labelledby="question-paths-heading">
+      <h2 id="question-paths-heading">What are you trying to find out?</h2>
+      <p class="body-copy">Choose the outcome you need to understand, then open the matching explanation. Rainfall totals, city snow, mountain snow storage and drought recovery require different evidence.</p>
+      <ul>
+        <li><a href="/winter-outlook/#winter-maps-heading">Will the season favor more rain?</a><p>Read the dated precipitation map, target months and category legend.</p></li>
+        <li><a href="/impacts/pacific-northwest-winter/#snow-questions-heading">Will Seattle or Portland get snow?</a><p>Separate lowland snowfall from a mountain snowpack or a seasonal temperature average.</p></li>
+        <li><a href="/impacts/california-snow-vs-rain/#swe-percent-heading">How much water is stored in mountain snow?</a><p>Read SWE, its observation date and its reference before comparing percentages.</p></li>
+        <li><a href="/learn/el-nino-and-drought-recovery/">Will a wetter season end drought?</a><p>Check which soil, river, reservoir or groundwater store needs to recover.</p></li>
+      </ul>
+      <p class="body-copy">For an approaching storm, travel or a safety decision, start with <a href="https://www.weather.gov/">local NWS forecasts and warnings</a>.</p>
+    </section>
     <section class="regional-section" aria-labelledby="guides-heading"><h2 id="guides-heading">Choose your region or question</h2><div class="regional-grid">
       <article><img class="card-preview" src={manifest.assets['sierra-snow-level'].src} width={manifest.assets['sierra-snow-level'].width} height={manifest.assets['sierra-snow-level'].height} alt={manifest.assets['sierra-snow-level'].alt} loading="lazy" decoding="async" /><CloudRain size={24} /><h3>California rain or Sierra snow?</h3><p>A wetter outlook cannot determine the snow line. Separate storm precipitation, resort snowfall and water stored in the snowpack.</p><a href="/impacts/california-snow-vs-rain/">California rain and snow <ArrowUpRight size={13} /></a></article>
       <article><img class="card-preview" src={manifest.assets['northwest-snow'].src} width={manifest.assets['northwest-snow'].width} height={manifest.assets['northwest-snow'].height} alt={manifest.assets['northwest-snow'].alt} loading="lazy" decoding="async" /><p class="image-credit">USDA Forest Service / Todd Leeds; Yellow Pine, Idaho. Location photo, not current snow conditions. <a href={manifest.assets['northwest-snow'].source}>Photo source</a>.</p><Snowflake size={24} /><h3>Pacific Northwest winters</h3><p>How El Niño and La Niña can shift winter conditions in Washington, Oregon and Idaho, and why mountain snow differs from city snow.</p><a href="/impacts/pacific-northwest-winter/">Northwest winter and snowpack <ArrowUpRight size={13} /></a></article>
@@ -27,6 +38,11 @@ import { ArrowUpRight, CloudRain, Snowflake, Thermometer } from '@lucide/astro';
   </div>
 </Layout>
 <style>
+  .question-paths ul { list-style:none; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; margin:20px 0; }
+  .question-paths li { min-width:0; padding:18px; border:1px solid var(--line-strong); border-radius:8px; }
+  .question-paths li a { display:flex; align-items:center; min-height:44px; color:var(--green); text-decoration:underline; text-underline-offset:4px; font-size:17px; line-height:1.6; }
+  .question-paths li p { margin-top:8px; font-size:15px; line-height:1.8; color:var(--muted); }
+  @media(max-width:650px) { .question-paths ul { grid-template-columns:1fr; } }
   .image-credit { font-size:12px; line-height:1.7; color:var(--muted); }
   .image-credit a { margin-top:0; }
   .card-preview { display:block; width:100%; height:auto; aspect-ratio:5 / 3; object-fit:contain; background:#10201d; margin-bottom:20px; border-radius:8px; }

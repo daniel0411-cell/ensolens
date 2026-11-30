@@ -49,6 +49,8 @@ After editing, check visible text, tables, teaching diagrams, original assets, r
 
 ## Search evidence and update triggers
 
+The forecast reliability section uses a hypothetical 70% example, not a measured CPC success rate. Its November 30, 2026 source record distinguishes regional temperature/precipitation verification from ENSO phase verification. Do not add an accuracy percentage without a matching dataset, target/lead, index definition, sample and reference. The question-based regional links and native long-page directories introduce no new manual feed or recurring publishing duty; review their destinations when the linked sections change.
+
 Use the dated November 26 GSC baseline in PROGRESS.md; it is a historical measurement, not November 27 traffic. Retain the November 17 impacts/neutral title-description experiment until the planned December 1–15 review window supplies useful comparable evidence. Use the same property, search type, date windows and filters, then inspect page/query and country/device differences where available. Small samples and anonymized queries limit inference; missing metrics stay missing. No arbitrary impression threshold guarantees a useful conclusion.
 
 Do not manufacture a weekly article when sources or interpretation have not materially changed. Keep source/health review in the existing weekly 20-minute allowance and product checks in the existing monthly review; use additional editing time only for supported changes. A routine read without substantive edits does not advance lastmod. Revisit evergreen methods when official definitions change, a source fails, a reproducible correction arrives or a recurring real reader question reveals a gap.

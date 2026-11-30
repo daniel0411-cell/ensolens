@@ -1,4 +1,5 @@
 ---
+import TopicNav from '../components/TopicNav.astro';
 import ExplainerVisual from '../components/ExplainerVisual.astro';
 import { forecastChanges, phaseNames } from '../lib/forecast-changes';
 import Layout from '../layouts/Layout.astro';
@@ -57,7 +58,15 @@ const comparisonRows = forecast.rows.map(row => {
       </div>
     </div>
 
-    <nav class="forecast-contents" aria-label="Forecast tasks"><a href="#probability-heading">Current probabilities</a><a href="#comparison-heading">Changes since last issue</a><a href="#strength-heading">Strength</a><a href="#roni-range-heading">Forecast ranges</a><a href="#reading-probabilities-heading">How to read the odds</a><a href="#wmo-record-heading">Record claims</a></nav>
+    <TopicNav label="Forecast tasks" compact links={[
+      { href:'#probability-heading', text:'Current probabilities' },
+      { href:'#comparison-heading', text:'Changes since last issue' },
+      { href:'#strength-heading', text:'Strength' },
+      { href:'#roni-range-heading', text:'Forecast ranges' },
+      { href:'#reading-probabilities-heading', text:'Read the odds' },
+      { href:'#forecast-reliability-heading', text:'Assess reliability' },
+      { href:'#wmo-record-heading', text:'Record claims' },
+    ]} />
     <!-- Active Winter Highlight -->
     <div class="forecast-summary">
       <div>
@@ -198,10 +207,17 @@ const comparisonRows = forecast.rows.map(row => {
       <p class="figure-note">Definitions checked November 12, 2026: <a href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/" target="_blank" rel="noreferrer">CPC ENSO probabilities</a>. The numerical teaching examples above remain separate from the live official table.</p>
     </section>
 
-    <section class="lifecycle-section" aria-labelledby="forecast-use-heading">
-      <span class="eyebrow">A THREE-STEP READING CHECK</span>
-      <h2 id="forecast-use-heading">Before you turn an ENSO probability into a plan</h2>
-      <p class="body-copy">Confirm the issue date and target season, keep all three states in view, then choose the right forecast horizon. Use the <a href="#reading-probabilities-heading">probability reading guide</a> for the first two checks and the <a href="/winter-outlook/#forecast-horizon-heading">season-to-storm guide</a> for regional or local decisions.</p>
+    <section class="lifecycle-section" aria-labelledby="forecast-reliability-heading">
+      <h2 id="forecast-reliability-heading">How reliable is an ENSO probability forecast?</h2>
+      <p class="body-copy">A probability tells you how much chance a forecast assigns to an outcome. Reliability asks whether outcomes occur about as often as those probabilities imply across many comparable forecasts. A large percentage is not, by itself, evidence of measured forecast skill.</p>
+      <div class="lifecycle-answer"><h3>Why can a 70% forecast still miss?</h3><p class="body-copy"><strong>Hypothetical example, not a CPC forecast or performance result:</strong> an outlook assigning 70% to El Niño leaves 30% for neutral and La Niña combined. Either alternative can occur. Across a sufficiently large set of comparable forecasts assigning 70%, a well-calibrated system would have El Niño occur roughly 70% of the time, allowing for sampling uncertainty. This does not require exactly seven outcomes in every ten cases.</p></div>
+      <div class="explanation-grid">
+        <div><h3>Calibration: do stated odds match outcomes?</h3><p>Group comparable forecasts by their stated probability and compare with observed frequency. Keep the product, index definition, target season, lead time and data version consistent. Small samples give uncertain estimates; adjacent overlapping seasons are related cases, not independent repetitions.</p></div>
+        <div><h3>Skill: better than which reference?</h3><p>A forecast can match long-run frequencies without distinguishing one situation from another. Skill asks whether it improves on a stated reference forecast. Check the variable, region, period, score and reference before reading a verification result as evidence for your decision.</p></div>
+      </div>
+      <p class="body-copy">CPC’s <a href="https://www.cpc.ncep.noaa.gov/products/verification/summary/index.php?page=tutorial">verification tutorial</a> explains that skill is relative performance, and that its ranked probability skill score compares multi-category probabilities with a reference forecast. That tool evaluates regional temperature and precipitation outlooks; its scores are not an accuracy percentage for the ENSO phase table above. We do not report an ENSO skill score without a matching verification dataset.</p>
+      <p id="forecast-use-heading" class="body-copy">To assess a particular winter outlook, first <a href="/winter-outlook/#winter-verification-heading">match the original issue to its completed target and observations</a>. One outcome can be scored, but one correct or incorrect season cannot establish long-run reliability. For a plan today, check the issue and target, retain all three phase probabilities, and choose the <a href="/winter-outlook/#forecast-horizon-heading">forecast horizon that fits the decision</a>.</p>
+      <p class="figure-note">Method guidance checked November 30, 2026. <a href="/references/forecast-verification-2026-11-30.txt">Source record and teaching-example limits</a>. No new accuracy measurement or live verification feed is introduced.</p>
     </section>
 
     <section class="lifecycle-section" aria-labelledby="super-el-nino-heading">
@@ -314,21 +330,21 @@ const comparisonRows = forecast.rows.map(row => {
   <script>import { initCharts } from '../scripts/charts'; initCharts();</script>
 </Layout>
 <style>
+  :global(#probability-heading) { scroll-margin-top:110px; }
   .revision-summary h3 { font-size:20px; line-height:1.5; margin:0 0 12px; }
   .revision-summary p,.revision-summary li,.revision-summary strong { font-size:15px; line-height:1.8; }
   .revision-summary ul { padding-left:22px; margin:12px 0; }
   .revision-summary li { margin:8px 0; }
-  .forecast-contents { display:flex; flex-wrap:wrap; gap:14px; margin:20px 0; font-size:14px; }
-  .forecast-contents a { color:var(--green); text-decoration:underline; }
   .forecast-summary { padding:20px; margin:24px 0; }
   .forecast-big { font-size:48px; }
   .record-context summary { cursor:pointer; color:var(--green); line-height:1.6; }
   .record-context .figure-note { display:block; }
-  #forecast-use-heading, #boundaries-heading, #roni-range-heading, #november-update-heading, #strength-heading, #super-el-nino-heading, #wmo-record-heading, #reading-probabilities-heading, #comparison-heading { scroll-margin-top: 100px; }
+  #forecast-reliability-heading, #forecast-use-heading, #boundaries-heading, #roni-range-heading, #november-update-heading, #strength-heading, #super-el-nino-heading, #wmo-record-heading, #reading-probabilities-heading, #comparison-heading { scroll-margin-top: 100px; }
   .roni-ranges strong { font-variant-numeric: tabular-nums; }
   section[aria-labelledby="roni-range-heading"] .figure-note { display: block; }
   #strength-table { min-width: 720px; }
   #strength-table th, #strength-table td { white-space: nowrap; }
+  section[aria-labelledby="forecast-reliability-heading"] .figure-note,
   section[aria-labelledby="november-update-heading"] .figure-note,
   section[aria-labelledby="strength-heading"] .figure-note,
   section[aria-labelledby="reading-probabilities-heading"] .figure-note,

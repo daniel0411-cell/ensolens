@@ -1,4 +1,5 @@
 ---
+import TopicNav from '../../components/TopicNav.astro';
 import ExplainerVisual from '../../components/ExplainerVisual.astro';
 import GuideTeaching from '../../components/GuideTeaching.astro';
 import Layout from '../../layouts/Layout.astro';
@@ -11,10 +12,18 @@ const questions = [
 <Layout title="California: Does El Niño mean snow or rain?" active="winter" description="Why a wetter California winter need not mean a deeper Sierra snowpack. Understand snow levels, snow water equivalent and the forecasts Tahoe and Mammoth visitors need.">
   <div class="page-shell subpage lifecycle-page">
     <div class="page-intro"><div><span class="eyebrow">CALIFORNIA · UPDATED NOVEMBER 27, 2026</span><h1>California rain<br /><span>or Sierra snow?</span></h1><p>What an ENSO outlook can tell Tahoe and Mammoth visitors—and what a local forecast must answer.</p></div></div>
+    <TopicNav label="California guide topics" links={[
+      { href:'#california-outlook-heading', text:'Dated winter outlook' },
+      { href:'#california-decisions-heading', text:'Trip or water supply?' },
+      { href:'#atmospheric-river-heading', text:'Atmospheric rivers' },
+      { href:'#swe-percent-heading', text:'Read SWE percentages' },
+      { href:'#dwr-report-heading', text:'Read a DWR report' },
+      { href:'#station-basin-heading', text:'Station vs basin' },
+    ]} />
     <section class="lifecycle-section"><h2>Precipitation is only half the story.</h2><p class="body-copy">ENSO can shift California’s winter precipitation odds, particularly in the south. It does not determine the temperature or track of each storm. Sierra snow accumulation depends on precipitation, elevation, storm temperature and later melting.</p><p class="body-copy">A warm, moisture-rich storm may bring rain to lower slopes and snow higher up. A colder storm with less total moisture may deliver more low-elevation snow. An El Niño label cannot settle that distinction.</p></section>
     <section class="lifecycle-section" aria-labelledby="california-outlook-heading"><h2 id="california-outlook-heading">A wetter November outlook is still not a snow forecast</h2><p class="body-copy">CPC's November 19, 2026 outlook favors above-normal California precipitation for December 2026–February 2027, relative to 1991–2020. Its discussion explicitly increases wet-category probabilities for California and the Desert Southwest compared with October 15. That is a revision to seasonal odds, not an observed increase in snow or a guarantee of a wet season.</p><p class="body-copy">Read the <a href="/winter-outlook/#november-changes-heading">saved maps and same-winter comparison</a>, then use <a href="https://www.weather.gov/rev/">NWS snow-level forecasts</a> for the relevant elevation as a storm approaches. After snowfall, check <a href="https://cdec.water.ca.gov/snow/">dated DWR SWE observations</a> and their reference definition. Neither Tahoe nor Mammoth snowfall can be calculated from the precipitation-category probability.</p></section>
     <GuideTeaching slug="california-snow" />
-    <section class="regional-section"><h2>Choose the measurement for the decision.</h2><div class="regional-grid">
+    <section class="regional-section"><h2 id="california-decisions-heading">Choose the measurement for the decision.</h2><div class="regional-grid">
       <article><h3>A ski trip</h3><p>Use local snow-level, wind and precipitation forecasts and resort operations reports. Conditions can differ between the base and summit and change within one storm.</p><a href="https://www.weather.gov/rev/">NWS Reno: Tahoe and Mammoth area</a></article>
       <article><h3>Water supply</h3><p>Track snow water equivalent (SWE), precipitation and storage. Snow depth alone does not measure how much water is stored in the mountain snowpack.</p><a href="https://cdec.water.ca.gov/snow/">California DWR snow observations</a></article>
       <article><h3>Flood preparedness</h3><p>Read current warnings, local runoff outlooks and reservoir guidance. Soil wetness and individual storms matter more than a seasonal ENSO label.</p><a href="https://www.weather.gov/">National Weather Service</a></article>
@@ -62,6 +71,7 @@ const questions = [
   <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: questions.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) }).replace(/</g, '\\u003c')} />
 </Layout>
 <style>
+  h2[id] { scroll-margin-top:110px; }
   #california-outlook-heading { scroll-margin-top: 110px; }
   .dwr-example { width: 100%; min-width: 0; text-align: left; }
   .dwr-example th:first-child { white-space: nowrap; }

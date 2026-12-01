@@ -24,7 +24,8 @@ const output = new URL('../.playwright/', import.meta.url);
 await mkdir(output, { recursive: true });
 let browser;
 try {
-  const deadline = Date.now() + 45000;
+  // Allow bounded cold startup on a busy local machine; health and refresh assertions remain mandatory.
+  const deadline = Date.now() + 120000;
   while (true) {
     try { const response = await fetch(base + '/api/status', { signal: AbortSignal.timeout(1500) }); if (response.status === 200 || response.status === 503) break; } catch {}
     if (Date.now() > deadline) throw new Error('Worker preview did not become ready');

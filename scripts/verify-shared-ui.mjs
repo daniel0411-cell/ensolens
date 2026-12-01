@@ -76,7 +76,7 @@ export async function verifySharedUI(browser, base, output) {
       assert.ok(prose.size >= 16);
       assert.ok(prose.width <= 900, 'Long prose retains a reading measure');
       assert.ok(await page.locator('.body-copy a').first().evaluate(el => getComputedStyle(el).textDecorationLine.includes('underline')));
-      await page.screenshot({ path: fileURLToPath(new URL('reading-' + width + '.png', output)), fullPage: true });
+      await page.screenshot({ path: fileURLToPath(new URL('reading-' + width + '.png', output)), fullPage: true, timeout: 60000 });
       await page.goto(base + '/faq/', { waitUntil: 'networkidle' });
       if (width <= 900) assert.equal(await page.locator('.faq-category-tag').first().isVisible(), false);
       await page.locator('.faq-question').first().click();

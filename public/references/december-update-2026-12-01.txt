@@ -1,0 +1,29 @@
+ENSOLens source record — checked December 1, 2026 (Asia/Shanghai)
+
+- Monthly discussion: https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html
+  - Actual header: `300 PM EST Mon Nov 30 2026`, `30-DAY OUTLOOK DISCUSSION FOR DEC 2026`. This is December 1, 04:00 Asia/Shanghai. The previous November 30 site release at 19:15 Shanghai preceded it.
+  - The page separates the updated discussion from `Previous mid-month discussion below`. Do not accidentally treat that retained older text as the latest assessment.
+  - Updated text: `Above normal precipitation is favored along the entire West Coast of the CONUS` and `Above normal precipitation is slightly favored into the interior Pacific Northwest in the updated December outlook`.
+  - Updated text: `Probabilities favoring above normal temperatures are increased relative to the previous outlook for the southeastern CONUS and eastern Gulf Coast`.
+  - Updated text: temperature probabilities `exceed 70 percent in some areas of the upper Great Lakes region`. This is a regional temperature-category forecast, not an ENSO probability or a snowfall claim.
+  - Updated precipitation text describes high above-normal odds for Southern California, southern Nevada and much of Arizona; increased wet odds from the Southeast into parts of the Ohio Valley, Mid-Atlantic and Northeast; EC for much of the Rio Grande Valley; below-normal favored for the Northern Plains. These are textual regional descriptions, not verified numerical map contours.
+  - Reference period: 1991–2020. Next January monthly outlook scheduled December 17, 2026; schedule is not evidence of publication.
+- Seasonal discussion: https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus05.html
+  - Actual header remains `830 AM EST Thu Nov 19 2026`.
+  - Target DJF 2026–27, reference 1991–2020. Near-normal temperature favored for parts of the Southeast; wet precipitation favored for southwestern Oregon and California; dry favored for parts of the Great Lakes and northern Rockies.
+  - New seasonal set scheduled December 17. The new monthly issue does not replace the dated seasonal maps.
+
+The monthly discussion also quotes a weekly Niño 3.4 value relative to global tropical SST. Do not insert that value into the dashboard's conventional weekly SST series or infer a time trend by comparing unmatched definitions. This research did not verify the underlying weekly observation or a new ENSO phase issue.
+
+
+Original monthly maps verified visually in in-app browser: title, valid December 2026, issued November 30, 2026 and complete probability legends. Both 3300×2550; preserved unmodified. NOAA CPC government forecast maps; no third-party credits shown; attribution retained, no endorsement implied.
+
+https://www.cpc.ncep.noaa.gov/products/predictions/30day/off15_temp.gif
+Saved: /images/outlooks/2026-12/december-temperature.gif
+SHA256: c50e807062b21d0009862051fb37327a05d3900ba00d6a41878cda0a2cb4ab91
+
+https://www.cpc.ncep.noaa.gov/products/predictions/30day/off15_prcp.gif
+Saved: /images/outlooks/2026-12/december-precipitation.gif
+SHA256: 228d86d3c8cc6db4a2f3e5aada881c3cb5b3ba734ab0849bda0bd26833e1f012
+
+Interpretation: monthly versus seasonal is a different-target comparison, not a DJF revision. A monthly category supplies neither snowfall nor SWE nor an individual storm forecast. No current ENSO observation, phase, or GSC/Bing measurement is changed by this editorial update.

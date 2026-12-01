@@ -77,10 +77,10 @@ for (const path of paths) {
   }
   if (path === '/impacts/' || path === '/impacts/pacific-northwest-winter/' || path === '/forecast/enso-neutral/') {
     assert.equal($('h1').length, 1);
-    assert.match($('.eyebrow').first().text(), path === '/forecast/enso-neutral/' ? /NOVEMBER 17, 2026/ : path === '/impacts/pacific-northwest-winter/' ? /NOVEMBER 30, 2026/ : /NOVEMBER 30, 2026/);
+    assert.match($('.eyebrow').first().text(), path === '/forecast/enso-neutral/' ? /NOVEMBER 17, 2026/ : path === '/impacts/pacific-northwest-winter/' ? /DECEMBER 1, 2026/ : /DECEMBER 1, 2026/);
     for (const element of $('main a[href^="/"]').toArray()) {
       const target = $(element).attr('href').split('#')[0];
-      assert.ok(paths.includes(target) || target.startsWith('/images/') || target === '/references/winter-reading-2026-11-30.txt', path + ' has an unknown internal destination: ' + target);
+      assert.ok(paths.includes(target) || target.startsWith('/images/') || ['/references/winter-reading-2026-11-30.txt', '/references/december-update-2026-12-01.txt'].includes(target), path + ' has an unknown internal destination: ' + target);
     }
     for (const element of $('main img').toArray()) {
       const asset = await request($(element).attr('src'));
@@ -208,7 +208,9 @@ for (const path of paths) {
     for (const product of ['WK34', '610day', '814day', '30day']) {
       assert.equal($('a[href="https://www.cpc.ncep.noaa.gov/products/predictions/' + product + '/"]').length, 1);
     }
-    assert.equal($('.outlook-maps img').length, 2);
+    assert.equal($('.outlook-maps img').length, 4);
+    assert.equal($('#december-update-heading').length, 1);
+    assert.equal($('.outlook-maps img[src^="/images/outlooks/2026-12/"]').length, 2);
     for (const image of $('.outlook-maps img').toArray()) {
       const asset = await request($(image).attr('src'));
       assert.equal(asset.status, 200);
@@ -279,7 +281,7 @@ for (const entry of sitemapXml('url').toArray()) {
 }
 for (const path of ['/learn/enso-jet-stream-teleconnections/', '/learn/enso-model-plumes-and-probabilities/', '/', '/forecast/', '/forecast/when-will-it-end/', '/faq/', '/historical/', '/winter-outlook/', '/impacts/', '/impacts/california-snow-vs-rain/', '/impacts/pacific-northwest-winter/', '/forecast/enso-neutral/', '/methodology/']) {
   const entry = sitemapXml('url').filter((_, element) => sitemapXml(element).find('loc').text() === host + path);
-  const expected = ['/forecast/','/impacts/','/winter-outlook/','/impacts/pacific-northwest-winter/','/learn/enso-jet-stream-teleconnections/'].includes(path) ? '2026-11-30' : ['/','/faq/','/forecast/','/historical/','/impacts/california-snow-vs-rain/'].includes(path) ? '2026-11-27' : ['/forecast/when-will-it-end/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-25' : ['/winter-outlook/', '/impacts/california-snow-vs-rain/', '/impacts/pacific-northwest-winter/', '/learn/kelvin-waves-and-enso/', '/learn/nino-regions-explained/', '/learn/climate-normals-and-anomalies/', '/learn/el-nino-and-drought-recovery/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-23' : ['/faq/','/historical/','/forecast/','/winter-outlook/','/impacts/','/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-11-21' : ['/historical/','/methodology/','/impacts/california-snow-vs-rain/'].includes(path) ? '2026-11-19' : ['/impacts/','/forecast/enso-neutral/','/winter-outlook/','/forecast/','/methodology/'].includes(path) ? '2026-11-17' : ['/faq/','/historical/','/forecast/when-will-it-end/','/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-11-13' : '2026-11-12';
+  const expected = ['/impacts/','/winter-outlook/','/impacts/pacific-northwest-winter/','/impacts/california-snow-vs-rain/'].includes(path) ? '2026-12-01' : ['/forecast/','/impacts/','/winter-outlook/','/impacts/pacific-northwest-winter/','/learn/enso-jet-stream-teleconnections/'].includes(path) ? '2026-11-30' : ['/','/faq/','/forecast/','/historical/','/impacts/california-snow-vs-rain/'].includes(path) ? '2026-11-27' : ['/forecast/when-will-it-end/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-25' : ['/winter-outlook/', '/impacts/california-snow-vs-rain/', '/impacts/pacific-northwest-winter/', '/learn/kelvin-waves-and-enso/', '/learn/nino-regions-explained/', '/learn/climate-normals-and-anomalies/', '/learn/el-nino-and-drought-recovery/', '/learn/enso-model-plumes-and-probabilities/'].includes(path) ? '2026-11-23' : ['/faq/','/historical/','/forecast/','/winter-outlook/','/impacts/','/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-11-21' : ['/historical/','/methodology/','/impacts/california-snow-vs-rain/'].includes(path) ? '2026-11-19' : ['/impacts/','/forecast/enso-neutral/','/winter-outlook/','/forecast/','/methodology/'].includes(path) ? '2026-11-17' : ['/faq/','/historical/','/forecast/when-will-it-end/','/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-11-13' : '2026-11-12';
   assert.equal(entry.find('lastmod').text(), expected);
 }
 const missing = await request('/missing-page-check/');

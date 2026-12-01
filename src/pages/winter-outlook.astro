@@ -7,12 +7,13 @@ const maps = [
   { name: 'Precipitation', file: 'djf-precipitation.gif', alt: 'CPC precipitation outlook issued November 19, 2026 for December 2026 through February 2027: wetter favored in southwestern Oregon, California, the Southwest and much of the southern and eastern U.S.; drier favored in the northern Rockies and parts of the Great Lakes.', note: 'Wetter conditions are favored in southwestern Oregon, California, the Southwest and much of the southern and eastern U.S. Drier conditions are favored in the northern Rockies and parts of the Great Lakes.' },
 ];
 ---
-<Layout title="U.S. Winter Outlook 2026–27" active="winter" description="NOAA CPC's November 19 outlook for December 2026–February 2027: dated temperature and precipitation maps, regional interpretation, equal chances and snowfall limits.">
+<Layout title="U.S. Winter Outlook 2026–27" active="winter" description="NOAA CPC's November 19 outlook for December 2026–February 2027: dated seasonal maps, the November 30 December update, regional interpretation and snowfall limits.">
   <div class="page-shell subpage lifecycle-page">
-    <div class="page-intro"><div><span class="eyebrow">CPC ISSUE NOVEMBER 19, 2026 · CONTENT UPDATED NOVEMBER 30</span><h1>U.S. winter<br /><span>2026–27.</span></h1><p>December 2026–February 2027: the temperature and precipitation outlook, region by region.</p></div></div>
-    <div class="content-notice"><Info size={18} /><div><strong>A dated outlook, not a storm forecast.</strong><p>The maps and interpretation below preserve the November 19, 2026 issue for DJF 2026–27. They are reviewed manually and do not update with the dashboard's ENSO feed. The next scheduled seasonal outlook is December 17, 2026; check the <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/">current CPC outlook</a> after that release for subsequent revisions.</p></div></div>
+    <div class="page-intro"><div><span class="eyebrow">CPC ISSUE NOVEMBER 19, 2026 · CONTENT UPDATED DECEMBER 1</span><h1>U.S. winter<br /><span>2026–27.</span></h1><p>December 2026–February 2027: the temperature and precipitation outlook, region by region.</p></div></div>
+    <div class="content-notice"><Info size={18} /><div><strong>A dated outlook, not a storm forecast.</strong><p>The seasonal maps preserve the November 19, 2026 issue for DJF 2026–27; the separate monthly section preserves the November 30 issue for December only. They are reviewed manually and do not update with the dashboard's ENSO feed. The next scheduled seasonal outlook is December 17, 2026; check the <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/">current CPC outlook</a> after that release for subsequent revisions.</p></div></div>
     <TopicNav label="Winter outlook topics" links={[
-      { href:'#winter-maps-heading', text:'Saved maps' },
+      { href:'#december-update-heading', text:'December update' },
+      { href:'#winter-maps-heading', text:'Saved winter maps' },
       { href:'#november-changes-heading', text:'November changes' },
       { href:'#regional-heading', text:'Regional reading' },
       { href:'#probability-examples-heading', text:'Probability examples' },
@@ -21,6 +22,18 @@ const maps = [
       { href:'#monthly-seasonal-heading', text:'December vs DJF' },
       { href:'#winter-verification-heading', text:'Check the outcome' },
     ]} />
+    <section class="lifecycle-section" aria-labelledby="december-update-heading">
+      <span class="eyebrow">MONTHLY ISSUE NOVEMBER 30, 2026 · VALID DECEMBER 2026</span>
+      <h2 id="december-update-heading">December update: wetter West Coast, a separate winter outlook</h2>
+      <p class="body-copy">CPC's November 30 monthly update favors above-normal December precipitation along the entire contiguous U.S. West Coast, with a slight wet tilt extending into the interior Pacific Northwest. Above-normal temperatures are favored across the northern tier and along the California coast. These are probabilities for December mean temperature and total precipitation relative to 1991–2020, not observed conditions or a forecast of individual storms.</p>
+      <div class="outlook-maps">
+        <figure><h3>December temperature</h3><a href="/images/outlooks/2026-12/december-temperature.gif" target="_blank" rel="noreferrer" aria-label="Open full-size December temperature outlook map"><img src="/images/outlooks/2026-12/december-temperature.gif" width="3300" height="2550" loading="lazy" decoding="async" alt="CPC monthly temperature outlook issued November 30, 2026, valid December 2026: above normal favored across the northern tier and along the California coast; below normal in a small Arizona–New Mexico area." /></a><figcaption>December mean temperature. Warm-category odds exceed 70% in some upper Great Lakes areas according to the discussion; this is neither an ENSO probability nor a snowfall forecast. <a href="/images/outlooks/2026-12/december-temperature.gif">Full-size temperature map</a>.</figcaption></figure>
+        <figure><h3>December precipitation</h3><a href="/images/outlooks/2026-12/december-precipitation.gif" target="_blank" rel="noreferrer" aria-label="Open full-size December precipitation outlook map"><img src="/images/outlooks/2026-12/december-precipitation.gif" width="3300" height="2550" loading="lazy" decoding="async" alt="CPC monthly precipitation outlook issued November 30, 2026, valid December 2026: above normal favored along the West Coast and much of the Southeast and East; below normal favored in the Northern Plains." /></a><figcaption>December precipitation total, including rain and the water equivalent of snow. Read the local contour and category legend; a wet tilt does not specify storm counts or snow storage. <a href="/images/outlooks/2026-12/december-precipitation.gif">Full-size precipitation map</a>.</figcaption></figure>
+      </div>
+      <p class="figure-note">Original NOAA / CPC maps, issued November 30, 2026, valid December 2026; saved December 1 with dates and legends intact. <a href="/references/december-update-2026-12-01.txt">Source extracts and map checksums</a>. The November 19 DJF maps below retain their original three-month target.</p>
+      <div class="regional-grid"><article><h3>Northwest: month versus season</h3><p>December's coastal and interior wet tilt differs from the saved DJF precipitation map's equal chances in Washington and northern Oregon. Different target periods are not a revision of the same winter forecast. <a href="/impacts/pacific-northwest-winter/#northwest-december-heading">Read the regional comparison</a>.</p></article><article><h3>Southeast: a monthly revision</h3><p>For the same December target, the updated discussion increases warm-category odds in the southeastern U.S. and eastern Gulf Coast relative to the initial monthly issue. Separately, the November 19 DJF outlook favors near-normal temperatures in parts of the Southeast. Do not treat that seasonal category as the updated December forecast.</p></article></div>
+      <p class="body-copy">For <a href="/impacts/california-snow-vs-rain/#california-december-heading">California rain versus Sierra snow</a>, combine this context with storm snow levels and dated SWE observations. The monthly discussion retains a “Previous mid-month discussion below” section: read its updated opening separately from the older text. The next January monthly outlook is scheduled for December 17; a schedule is not evidence that it has been issued.</p>
+    </section>
     <section class="lifecycle-section" aria-labelledby="winter-maps-heading">
       <h2 id="winter-maps-heading">Two maps. Different questions.</h2>
       <p class="body-copy">Temperature refers to the three-month average; precipitation refers to the three-month total. Both compare with the 1991–2020 climate reference period. Neither map predicts the timing of individual storms or cold spells.</p>
@@ -50,7 +63,7 @@ const maps = [
         <article><h3>Great Lakes precipitation: DJF</h3><p>The seasonal discussion favors below-normal precipitation for parts of the Great Lakes. This covers a different period and does not assert that each of the three months will be dry.</p></article>
       </div>
       <p class="body-copy">Do not infer a January–February forecast by subtracting these category probabilities. They describe separate distributions with different reference totals, not amounts that can be subtracted. First match the location on each map; “parts of the Great Lakes” is not a forecast for every lake or watershed.</p>
-      <p class="body-copy">This is a preserved November 19 teaching comparison, checked November 30, not a continuously updated monthly outlook. The monthly discussion scheduled an update for November 30; the page still displayed its November 19 issue when checked. Read the issue header on the <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html">rolling monthly discussion</a> and compare it with the <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus05.html">seasonal discussion</a> for subsequent changes. <a href="/references/winter-reading-2026-11-30.txt">Source extracts and scope</a>.</p>
+      <p class="body-copy">This preserves the initial November 19 December outlook as a teaching comparison, checked November 30. It is not the latest monthly assessment: the <a href="#december-update-heading">November 30 update above</a> was published afterward, at 3 p.m. EST (December 1, 04:00 in Shanghai). Keep the older example's date when comparing it with the <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html">rolling monthly discussion</a> and <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus05.html">seasonal discussion</a>. <a href="/references/winter-reading-2026-11-30.txt">Preserved initial-issue source extracts</a>.</p>
     </section>
     <section class="lifecycle-section" aria-labelledby="winter-verification-heading">
       <h2 id="winter-verification-heading">How should you check a winter outlook once the season begins?</h2>
@@ -104,7 +117,7 @@ const maps = [
   </div>
 </Layout>
 <style>
-  #monthly-seasonal-heading,#winter-verification-heading,#november-changes-heading,#winter-maps-heading,#regional-heading { scroll-margin-top:110px; }
+  #december-update-heading,#monthly-seasonal-heading,#winter-verification-heading,#november-changes-heading,#winter-maps-heading,#regional-heading { scroll-margin-top:110px; }
   #probability-examples-heading, #seasonal-lead-example, #forecast-horizon-heading, #winter-variability-heading, #mjo-enso-heading { scroll-margin-top: 100px; }
   .outlook-maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 24px; }
   figure { margin: 0; min-width: 0; }

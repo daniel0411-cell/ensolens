@@ -553,3 +553,10 @@ Older release statements below are historical checkpoints, not the current versi
 
 - contact@ensolens.com has an active Cloudflare routing rule to an existing verified destination; routing is enabled and its DNS records are locked. Domain MX/SPF/DKIM records were provisioned. Inbox delivery has not been observed; do not claim end-to-end receipt verification or publish the address yet.
 - The completion audit was followed by an explicitly requested deployment of checkpoint fef5b70. Both custom domains and the six-hour refresh schedule were confirmed in actual Wrangler output; the active version and deployment IDs are recorded above.
+
+## December 1, 2026 — monthly December content implementation (release pending)
+
+- Owner approved the four-page plan in CONTENT-OPPORTUNITIES-2026-12-01.md and direct deployment. Fetched origin; remote unchanged. Added the November 30 December monthly issue to winter outlook, Northwest and California guides, with a short impacts-index route. Retained November 19 initial December teaching example and unchanged November 19 DJF maps; only these four substantive page dates advance.
+- Verified official monthly discussion and both actual maps in background in-app browser. Saved unmodified 3300×2550 maps, rights/source records and SHA256 in public/references/december-update-2026-12-01.txt; representative page metadata imagery remains unchanged. No live ENSO values or title experiment changed.
+- Independent read-only review december_readonly_review found no scientific blockers; adopted two wording clarifications. Reviewer checked preserved evidence/maps, not a fresh independent NOAA fetch.
+- Initial type checks, 26 unit tests and 21 registered-image checks passed. Stopped before upload to incorporate review wording and checkpoint Git; full release gate and production verification still pending. No new release is claimed in this entry.

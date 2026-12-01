@@ -7,6 +7,7 @@ import { spawn, execFile } from 'node:child_process';
 import { createServer } from 'node:net';
 import { fileURLToPath } from 'node:url';
 import { verifyReadingUpdates } from './verify-reading-updates.mjs';
+import { verifyDecemberUpdate } from './verify-december-update.mjs';
 import { verifySharedUI } from './verify-shared-ui.mjs';
 
 let base = process.env.ENSOLENS_TEST_URL;
@@ -55,6 +56,7 @@ try {
   await verifySharedUI(browser, base, output);
   await verifyReadingUpdates(browser, base, output);
   await verifyTopicNavigation(browser, base, output);
+  await verifyDecemberUpdate(browser, base, output);
   for (const width of [1440, 390]) {
     const context = await browser.newContext({ viewport: { width, height: 1000 }, deviceScaleFactor: 1, acceptDownloads: true, reducedMotion: 'reduce' });
     const page = await context.newPage();
@@ -272,8 +274,10 @@ try {
       }
       if (path === '/winter-outlook/') {
         const maps = page.locator('.outlook-maps img');
-        assert.equal(await maps.count(), 2);
+        assert.equal(await maps.count(), 4);
         for (const map of await maps.all()) {
+          await map.scrollIntoViewIfNeeded();
+          await map.evaluate(image => image.decode());
           assert.equal(await map.evaluate(image => image.complete && image.naturalWidth === 3300 && image.naturalHeight === 2550), true);
         }
         await page.screenshot({ path: fileURLToPath(new URL('winter-' + width + '.png', output)), fullPage: true });

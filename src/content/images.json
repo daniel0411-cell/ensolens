@@ -240,6 +240,24 @@
       "source": "https://www.weather.gov/mhx/ensowhat",
       "rights": "ENSOLens original artwork; editable SVG and generator retained; scientific sources credited.",
       "caption": "Original ENSOLens conceptual phase comparison based on NWS definitions, rechecked November 27, 2026 (source has no displayed publication date). Strips show qualitative central/eastern equatorial Pacific temperature departures, not observations, thresholds or jet-stream maps. Neutral is neither event; SST is often near average, but ocean and atmosphere can be out of step. None of the phases guarantees normal local weather."
+    },
+    "december-temperature": {
+      "src": "/images/outlooks/2026-12/december-temperature.gif",
+      "width": 3300,
+      "height": 2550,
+      "alt": "CPC monthly temperature outlook issued November 30, 2026, valid December 2026: above normal favored across the northern tier and along the California coast; below normal in a small Arizona–New Mexico area.",
+      "credit": "NOAA CPC; November 30, 2026 issue, valid December 2026; original dates and legend retained.",
+      "source": "/references/december-update-2026-12-01.txt",
+      "rights": "NOAA CPC U.S. government forecast map; reproduced unmodified with attribution; no third-party credit shown; no endorsement implied."
+    },
+    "december-precipitation": {
+      "src": "/images/outlooks/2026-12/december-precipitation.gif",
+      "width": 3300,
+      "height": 2550,
+      "alt": "CPC monthly precipitation outlook issued November 30, 2026, valid December 2026: above normal favored along the West Coast and much of the Southeast and East; below normal favored in the Northern Plains.",
+      "credit": "NOAA CPC; November 30, 2026 issue, valid December 2026; original dates and legend retained.",
+      "source": "/references/december-update-2026-12-01.txt",
+      "rights": "NOAA CPC U.S. government forecast map; reproduced unmodified with attribution; no third-party credit shown; no endorsement implied."
     }
   },
   "pages": {

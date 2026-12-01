@@ -71,7 +71,7 @@ for (const path of paths) {
   }
   const nonExerciseContent = $('main').clone();
   nonExerciseContent.find('.reading-case').remove();
-  assert.doesNotMatch(nonExerciseContent.text(), /synthetic|example phase/i);
+  assert.doesNotMatch(nonExerciseContent.text(), /illustrative|synthetic|example phase/i);
   const readingCase = readingCases.find(item => item.path === path);
   if (readingCase) {
     assert.equal($('.reading-case').length, 1);

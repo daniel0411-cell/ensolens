@@ -102,7 +102,8 @@ try {
     await page.waitForFunction(() => [...document.querySelectorAll('canvas')].every(canvas => canvas.width > 0 && canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data.some((value, index) => index % 4 === 3 && value > 0)));
     assert.equal(await page.locator('#ocean-image').evaluate(image => image.complete && image.naturalWidth > 100), true);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), true, 'Homepage overflow at ' + width);
-    assert.doesNotMatch(await page.locator('main').innerText(), /illustrative|synthetic|example phase/i);
+    const nonExerciseText = await page.locator('main').evaluate(el => { const copy = el.cloneNode(true); copy.querySelectorAll('.reading-case').forEach(section => section.remove()); return copy.textContent; });
+    assert.doesNotMatch(nonExerciseText, /illustrative|synthetic|example phase/i);
     await page.getByRole('button', { name: '6M', exact: true }).click();
     assert.equal(await page.getByRole('button', { name: '6M', exact: true }).getAttribute('aria-pressed'), 'true');
     const trendDownload = page.waitForEvent('download');

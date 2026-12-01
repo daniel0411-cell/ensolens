@@ -1,6 +1,11 @@
 # ENSOLens Delivery Status
 
-Updated: 2026-11-30 (Asia/Shanghai)
+Updated: 2026-12-01 (Asia/Shanghai)
+
+## December content research — December 1
+
+- Clean starting source `cb91b2a`; read project/editorial/release records and current regional/winter coverage. Background browser research verified CPC's new November 30, 15:00 EST December monthly discussion (December 1, 04:00 Shanghai), published after the latest site release. Seasonal discussion still headed November 19; the monthly update does not replace its saved DJF maps. Preserved focused quotations, original URLs, issue/target/baseline, proposed four-page scope and limits in `CONTENT-OPPORTUNITIES-2026-12-01.md`.
+- Recommended a dated December/DJF comparison, Northwest monthly-versus-seasonal regional reading, concise California rain/snow application and a regional-index link. Existing probability/SWE/navigation explanations need no duplicate articles. Monthly map assets and numerical contours remain unverified pending implementation; no new weekly ENSO value, GSC/Bing measurement or traffic effect is claimed. Research/documentation only: application, page dates and production unchanged; no application tests or deployment required for this checkpoint.
 
 ## Forecast reliability and question navigation — November 30
 

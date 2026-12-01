@@ -1,4 +1,5 @@
 ---
+import ReadingCase from '../components/ReadingCase.astro';
 import ExplainerVisual from '../components/ExplainerVisual.astro';
 import Layout from '../layouts/Layout.astro';
 import { Download, ArrowUpRight, Clock, Flame, Snowflake } from '@lucide/astro';
@@ -140,6 +141,7 @@ const payload = JSON.stringify({ current: view.current, currentYear, benchmarks 
     </section>
 
     <div class="source-callout"><Clock size={20} /><div><strong>What does CPC expect next?</strong><p>The official phase probabilities are a monthly expert assessment informed by observations and models. They are separate from these historical curves.</p></div><a href="/forecast/">Official forecast <ArrowUpRight size={15} /></a></div>
+    <ReadingCase path="/historical/" />
   </div>
   <script>
     import { initCharts } from '../scripts/charts';

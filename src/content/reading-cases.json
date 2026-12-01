@@ -1,0 +1,362 @@
+[
+  {
+    "path": "/learn/kelvin-waves-and-enso/",
+    "title": "Can I compare the colors on two subsurface maps?",
+    "kind": "Map-reading exercise",
+    "prompt": "Suppose a warm-colored feature looks different in a later subsurface chart. The first legend spans −5 to +5°C; the second spans −3 to +3°C. Has the wave weakened?",
+    "answer": "The color change alone cannot answer that. Locate the feature using the dates and coordinates, then compare its labeled values using the same variable, depth range and reference. Two different color rulers can make an unchanged anomaly look different.",
+    "reason": "A temperature-anomaly section and a thermocline-depth chart are also different measurements. Even matching colors on the same scale would not establish that the same disturbance propagated between the two locations. This invented pair of legends contains no observed wave or propagation speed.",
+    "action": "Keep a short sequence from one analysis system, including every legend. If a common scale is unavailable, quote the numerical values and explain the limitation instead of calling the colors a trend.",
+    "next": {
+      "href": "/learn/how-enso-is-observed/",
+      "label": "Follow observations into an analysis"
+    },
+    "source": {
+      "href": "https://oceanservice.noaa.gov/facts/kelvin-waves.html",
+      "label": "NOAA: Kelvin-wave mechanism"
+    },
+    "basis": "Existing Kelvin-wave explanation; chart-comparison logic is an original hypothetical exercise."
+  },
+  {
+    "path": "/learn/soi-vs-ocean-indices/",
+    "title": "What would make an SOI comparison fair?",
+    "kind": "Comparison exercise",
+    "prompt": "A post compares a negative daily SOI with a positive seasonal ocean index and calls the pair contradictory. What should you request before accepting that conclusion?",
+    "answer": "Ask for the SOI provider, its normalization and the dates averaged. Then find the ocean product’s named index and three-month window. A daily pressure fluctuation and a seasonal temperature average cannot demonstrate a sustained disagreement on their own.",
+    "reason": "For a cleaner comparison, obtain a pressure series summarized over the same months using its provider’s method. Keep the original pressure and temperature units on separate labeled scales. Matching dates improves the comparison; it does not make the numbers interchangeable or prove that coupling is present.",
+    "action": "If a matching-window SOI product is unavailable, report the mismatch. Do not fill the gap by dividing one provider’s index by an assumed factor or using one unusually negative day as the seasonal value.",
+    "next": {
+      "href": "/methodology/#ocean-atmosphere-heading",
+      "label": "Check the coupled ocean and atmosphere"
+    },
+    "source": {
+      "href": "https://psl.noaa.gov/data/timeseries/month/DS/SOI/",
+      "label": "NOAA PSL: SOI calculation"
+    },
+    "basis": "Existing guide sources; no provider conversion factor or new observed values asserted."
+  },
+  {
+    "path": "/learn/nino-regions-explained/",
+    "title": "Does coastal warmth establish the Niño 3.4 value?",
+    "kind": "Geography exercise",
+    "prompt": "Imagine the same weekly SST product reports +1.5°C in Niño 1+2 and +0.4°C in Niño 3.4. Which number should a headline about Niño 3.4 use?",
+    "answer": "Use +0.4°C with its own box, week and baseline. The +1.5°C value describes different waters near the South American coast. It cannot replace the Niño 3.4 average, even though both numbers use degrees Celsius and come from the same analysis.",
+    "reason": "These values are invented to isolate geography. They do not declare a coastal event, neutral conditions or an official ENSO phase. The weekly window still differs from a three-month classification, and the atmospheric assessment remains necessary.",
+    "action": "When comparing a coastal headline with a dashboard, first locate both boxes on the diagram. If the place changes, describe the spatial contrast before discussing whether the event strengthened through time.",
+    "next": {
+      "href": "/forecast/enso-neutral/",
+      "label": "Why one near-average reading is insufficient"
+    },
+    "source": {
+      "href": "https://psl.noaa.gov/enso/data.html",
+      "label": "NOAA PSL: Niño-region boundaries"
+    },
+    "basis": "PSL boundaries rechecked December 1; hypothetical values, not observations."
+  },
+  {
+    "path": "/learn/enso-and-climate-change/",
+    "title": "Can a cooler year still be unusually warm?",
+    "kind": "Arithmetic exercise",
+    "prompt": "In a hypothetical global record using one fixed baseline, Year A is +1.4°C, Year B +1.2°C and Year C +1.3°C. Does the decline after Year A establish that long-term warming ended?",
+    "answer": "No. Year B is 0.2°C cooler than Year A while still 1.2°C above the selected reference. The year-to-year difference and the departure from the baseline answer different questions. Three invented annual values cannot establish a long-term trend.",
+    "reason": "They also cannot quantify the ENSO contribution. That requires an appropriate analysis of the global series and other influences; subtracting a Niño 3.4 anomaly from one of these global values would mix regions and methods. The exercise contains no attribution result.",
+    "action": "Keep a consistent global dataset and reference when comparing years, and use the longer record for a trend question. For a particular flood or heatwave, seek an event-specific assessment rather than assigning its cause from the annual ranking.",
+    "next": {
+      "href": "/learn/climate-normals-and-anomalies/",
+      "label": "Check the reference behind an anomaly"
+    },
+    "source": {
+      "href": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-4/",
+      "label": "IPCC AR6: climate projections and variability"
+    },
+    "basis": "Existing IPCC source; invented annual anomalies demonstrate arithmetic, not a new climate assessment."
+  },
+  {
+    "path": "/learn/marine-heatwaves-vs-el-nino/",
+    "title": "Does the same +2°C imply the same marine heatwave?",
+    "kind": "Product-selection exercise",
+    "prompt": "Two hypothetical coastal maps both show a +2°C surface anomaly. Can you conclude that the events have equal heatwave severity or equal fishery impacts?",
+    "answer": "No. First check the location, season, baseline, duration and definition used by each tracker. The same anomaly need not represent the same rarity in two different local climates. A single surface reading also leaves depth and persistence unresolved.",
+    "reason": "The California Current Blob-Class tracker has its own area and anomaly criteria. Those criteria should not be applied automatically to another coast or used to declare basin-wide El Niño. Equal numerical SST departures do not supply biological observations, closure notices or a count of affected organisms.",
+    "action": "Choose the regional tracker for the physical heatwave question and the responsible management source for ecological or fishery decisions. If either definition or duration is missing, state that the comparison is incomplete.",
+    "next": {
+      "href": "/learn/nino-regions-explained/",
+      "label": "Separate coastal and basin-scale geography"
+    },
+    "source": {
+      "href": "https://www.integratedecosystemassessment.noaa.gov/regions/california-current/california-current-marine-heatwave-tracker-blobtracker",
+      "label": "NOAA IEA: regional tracker methods"
+    },
+    "basis": "Existing tracker source and definitions; no current event or impact severity asserted."
+  },
+  {
+    "path": "/learn/el-nino-and-drought-recovery/",
+    "title": "How do I report mixed signs of recovery?",
+    "kind": "Water-supply exercise",
+    "prompt": "Imagine rain improves root-zone soil moisture, a reservoir remains below its seasonal reference and a nearby well has no new measurement. Is “the drought is over” a supported summary?",
+    "answer": "A better summary names each store: soil moisture improved, reservoir storage remains low relative to its stated reference, and groundwater recovery is unverified. The missing well reading is neither evidence of recovery nor evidence that the level stayed unchanged.",
+    "reason": "Keep the observation dates and geographic coverage attached to those statements. A well, reservoir catchment and regional soil-moisture estimate may sample different areas. Combining them into one recovery percentage would require a method and consistent coverage that this hypothetical example does not provide.",
+    "action": "Check the operator’s supply assessment for reservoir decisions and local groundwater observations for a well question. Continue to consult flood warnings when rain arrives; improved soil moisture and a short-term flood hazard can coexist.",
+    "next": {
+      "href": "/impacts/california-snow-vs-rain/",
+      "label": "Separate precipitation from stored snow water"
+    },
+    "source": {
+      "href": "https://www.usgs.gov/water-science-school/science/drought-and-groundwater-levels",
+      "label": "USGS: drought and groundwater"
+    },
+    "basis": "Existing water-store guidance; qualitative hypothetical, no claimed recovery rates."
+  },
+  {
+    "path": "/learn/enso-jet-stream-teleconnections/",
+    "title": "Can a warm seasonal average include a cold outbreak?",
+    "kind": "Arithmetic exercise",
+    "prompt": "Use an invented 90-day period with equal day weights: 80 days have daily-mean temperature anomalies of +3°C and 10 days have anomalies of −6°C, all relative to matching daily references.",
+    "answer": "The period-average anomaly is (80 × 3 + 10 × −6) ÷ 90 = +2°C. The average is warm even though ten days are substantially below their daily reference. This is arithmetic, not a forecast, a real winter record or an estimate of outbreak frequency.",
+    "reason": "A seasonal circulation tendency concerns the distribution of possible outcomes over a period. It cannot specify which ten days are cold, how cold a town becomes, whether snow falls or which process caused an actual outbreak. An ENSO phase alone does not provide that event attribution.",
+    "action": "For seasonal context use the dated outlook; for a developing outbreak use local temperature, wind-chill and warning products. When reviewing a season later, retain both its aggregate and its individual events rather than treating one as proof that the other is impossible.",
+    "next": {
+      "href": "/winter-outlook/#forecast-horizon-heading",
+      "label": "Choose the forecast for the right time window"
+    },
+    "source": {
+      "href": "https://www.weather.gov/mhx/ensowhat",
+      "label": "NWS: ENSO circulation and tendencies"
+    },
+    "basis": "NWS mechanism rechecked December 1; equal-weight 90-day arithmetic is invented."
+  },
+  {
+    "path": "/learn/enso-model-plumes-and-probabilities/",
+    "title": "What happens when one model contributes more lines?",
+    "kind": "Counting exercise",
+    "prompt": "Imagine System A supplies 20 ensemble members, all above a chosen threshold, while System B supplies five members, all below it. A plot shows all 25 members.",
+    "answer": "Counting lines gives 20 ÷ 25 = 80% above the threshold. Counting the two system means instead gives one of two, or 50%. Both calculations describe this invented collection under different weighting choices. Neither is automatically a calibrated 80% or 50% real-world probability.",
+    "reason": "The member count gives A four times as much weight as B. A model-mean plot uses a different unit of evidence, and systems can share errors. Adding a thick ensemble-mean curve as another vote would change the count again without adding an independent forecast.",
+    "action": "Identify whether the legend says member, model mean or multi-model mean before quoting agreement. For numerical phase odds, use the named probability product and its published method; do not combine heterogeneous line counts into an official forecast.",
+    "next": {
+      "href": "/forecast/#reading-probabilities-heading",
+      "label": "Read the official phase probabilities"
+    },
+    "source": {
+      "href": "https://forecast.ccsr.columbia.edu/forecasts/enso/methodology",
+      "label": "CCSR/IRI: probability and strength methods"
+    },
+    "basis": "Preserved November 23 methodology review; two-system example is hypothetical and not a description of IRI weighting."
+  },
+  {
+    "path": "/learn/climate-normals-and-anomalies/",
+    "title": "Why can 200% of normal still be little rain?",
+    "kind": "Arithmetic exercise",
+    "prompt": "Suppose a location’s reference precipitation for an early-season period is 0.5 mm and the observed total is 1.0 mm. What does 200% of that reference tell you?",
+    "answer": "The calculation is 1.0 ÷ 0.5 × 100 = 200%. The absolute excess is only 0.5 mm. A large ratio can come from a small denominator; it does not by itself establish substantial drought relief, a flood or an unusually high full-season total.",
+    "reason": "These amounts are invented, with a positive reference so the ratio is defined. They do not establish a percentile or a CPC forecast category. When the reference is zero, this percentage calculation is undefined; consult the product’s handling rather than inventing a ratio.",
+    "action": "Report the observed amount alongside the percentage, the reference statistic and the valid period. For water-supply questions, add basin storage evidence. Compare like periods instead of treating an early-season ratio as a percentage of the eventual seasonal supply.",
+    "next": {
+      "href": "/learn/el-nino-and-drought-recovery/",
+      "label": "Check what recovery would require"
+    },
+    "source": {
+      "href": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+      "label": "NOAA NCEI: climate normals"
+    },
+    "basis": "Existing normals source; original ratio arithmetic, no current rainfall observation."
+  },
+  {
+    "path": "/learn/how-enso-is-observed/",
+    "title": "Why can a buoy differ from a regional average?",
+    "kind": "Spatial-average exercise",
+    "prompt": "Consider a toy ocean region made of two equal-area cells. Their temperature anomalies are +2°C and 0°C, measured for the same time and reference. A buoy samples the warmer cell.",
+    "answer": "The equal-area regional mean is (+2 + 0) ÷ 2 = +1°C. A +2°C point reading is therefore compatible with a +1°C regional mean. Neither value has to be wrong. This deliberately simplified grid is not a reconstruction of Niño 3.4 or any actual buoy.",
+    "reason": "Real analyses use their own grids, observations, quality controls and spatial methods. Unequal-area cells would need appropriate weights, and a missing cell cannot simply be treated as 0°C. A regional index represents the processed field rather than every point inside it.",
+    "action": "Before reporting a sensor–index disagreement, match time, depth, dataset and baseline, then identify point versus area coverage. Use the analysis documentation to investigate a remaining discrepancy instead of assuming a sensor reading should equal the whole region.",
+    "next": {
+      "href": "/learn/nino-regions-explained/",
+      "label": "Locate the region being averaged"
+    },
+    "source": {
+      "href": "https://psl.noaa.gov/enso/data.html",
+      "label": "NOAA PSL: gridded SST datasets"
+    },
+    "basis": "PSL data-method distinctions rechecked December 1; toy equal-area grid is hypothetical."
+  },
+  {
+    "path": "/",
+    "title": "What should I save before sharing today’s ENSO reading?",
+    "kind": "Dashboard workflow",
+    "prompt": "Start with the official assessment and the weekly value above. A screenshot taken today can contain observations from an earlier week and a discussion issued on another date.",
+    "answer": "Keep four labels with the value: the named series, observation or target period, source issue where applicable, and reference baseline. Include the source-health notice if present. A retrieval timestamp tells you when the site checked the source, not when the ocean was measured.",
+    "reason": "If two visits show the same value, first compare their observation dates. Two successful checks of the same weekly issue do not create two independent observations. A failed check leaves the last validated reading available; that continuity cannot establish unchanged conditions.",
+    "action": "For “what happens next,” move to the forecast rather than extending the weekly line yourself. For a local winter decision, choose the regional outlook and location-specific forecast. This workflow explains the display; it makes no new claim about current strengthening or weakening.",
+    "next": {
+      "href": "/forecast/",
+      "label": "Go from observations to dated probabilities"
+    },
+    "source": {
+      "href": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+      "label": "CPC: diagnostic discussion"
+    },
+    "basis": "Existing dashboard/source-health behavior and methods; no new live values frozen in this text."
+  },
+  {
+    "path": "/forecast/",
+    "title": "Is a rise from 60% to 70% a 10% increase?",
+    "kind": "Revision arithmetic",
+    "prompt": "Suppose two invented CPC-style issues assign 60% and then 70% El Niño probability to the same target season and year, using the same definition.",
+    "answer": "The increase is 10 percentage points. Relative to the original probability it is approximately 16.7%: (70 − 60) ÷ 60 × 100. “Up 10 points” is the clearer forecast-comparison statement. The new value still leaves 30% for the other two phases combined.",
+    "reason": "Those calculations are only valid as a revision comparison if the target matches. Moving from one issue’s DJF row to the next issue’s JFM row changes the forecast period. Also retain the other two phase values: their redistribution explains which alternatives gained or lost probability.",
+    "action": "Use the fixed-target comparison above and keep both issue dates when reporting a change. These 60% and 70% values are hypothetical; they are not the current feed, a strength forecast or the chance of local winter damage.",
+    "next": {
+      "href": "/learn/enso-model-plumes-and-probabilities/",
+      "label": "Check what a forecast percentage represents"
+    },
+    "source": {
+      "href": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/outlook/",
+      "label": "CPC: ENSO probability product"
+    },
+    "basis": "Existing fixed-target comparison and CPC product; invented arithmetic, not a measured revision."
+  },
+  {
+    "path": "/forecast/when-will-it-end/",
+    "title": "Can I identify an ending from adjacent seasonal rows?",
+    "kind": "Timeline exercise",
+    "prompt": "Suppose a hypothetical table favors El Niño in DJF and neutral in JFM. Does that identify March 1 as the date El Niño ends?",
+    "answer": "No. DJF covers December–February and JFM January–March. January and February occur in both windows; each row describes a seasonal outcome, not a transition scheduled at its last month. A change in the favored category cannot identify a particular day.",
+    "reason": "Nor can you subtract the overlapping rows to obtain an official March-only probability. The rows are probabilities for seasonal classifications rather than additive monthly observations. They also describe forecasts, while an observed ending requires the dated ocean–atmosphere assessment.",
+    "action": "Summarize the forecast as a possible seasonal transition with the source’s uncertainty and horizon. Track subsequent consistent observations and official assessments for confirmation. Keep the ocean peak and regional impacts on their separate clocks.",
+    "next": {
+      "href": "/historical/#enso-frequency-heading",
+      "label": "Read episode duration and seasonal windows"
+    },
+    "source": {
+      "href": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/outlook/",
+      "label": "CPC: seasonal ENSO outlook"
+    },
+    "basis": "Existing lifecycle/season-window explanation; hypothetical rows introduce no new timing forecast."
+  },
+  {
+    "path": "/forecast/enso-neutral/",
+    "title": "Can neutral be most likely without being more likely than not?",
+    "kind": "Three-outcome exercise",
+    "prompt": "Take an invented seasonal forecast: neutral 45%, El Niño 40% and La Niña 15%. Neutral has the largest single probability. Is neutral more likely than the two event phases combined?",
+    "answer": "No. The event phases together have 40 + 15 = 55%, compared with 45% for neutral. Neutral is the most likely individual category, but it is below 50%. “Favored among three outcomes” and “more likely than not” are different statements.",
+    "reason": "The combined 55% is not a forecast for a fourth ENSO phase. It groups two mutually exclusive alternatives for this one target season. It cannot tell you which event occurs, the number of neutral days, local normal-weather odds or the sequence of phases in later seasons.",
+    "action": "When describing the published table, retain all three numbers and the target year. Use the official assessment for the present phase rather than promoting the highest forecast probability into an observed transition.",
+    "next": {
+      "href": "/forecast/#reading-probabilities-heading",
+      "label": "Read all three published phase probabilities"
+    },
+    "source": {
+      "href": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/outlook/",
+      "label": "CPC: three-state ENSO probabilities"
+    },
+    "basis": "Original probability arithmetic; preserves neutral title/description experiment and current-state distinction."
+  },
+  {
+    "path": "/historical/",
+    "title": "How should I choose a historical comparison?",
+    "kind": "Analogue-selection workflow",
+    "prompt": "Before choosing the year whose curve looks closest, write down the question: same-season ocean intensity, full-event evolution, or winter precipitation in a named region?",
+    "answer": "For ocean intensity, match the index, dataset version, baseline and seasonal window. For a trajectory, retain the calendar-year cutoff and missing observations. For a regional impact, obtain the corresponding regional outcome; this ocean chart does not contain it.",
+    "reason": "Selecting a year because its later winter resembles the outcome you want to predict reverses that order. A useful comparison should state why the benchmark was selected before using its outcome as evidence. The displayed benchmark set is illustrative, not a sample that supplies calibrated local rainfall probabilities.",
+    "action": "Use the weekly lookup and dated seasonal example to reproduce an ocean comparison first. If the records do not share a definition, report that limit. Do not rank a current event against an older seasonal index using the highest weekly number on this chart.",
+    "next": {
+      "href": "/winter-outlook/#winter-verification-heading",
+      "label": "Compare a regional forecast with its own outcome"
+    },
+    "source": {
+      "href": "https://psl.noaa.gov/enso/data.html",
+      "label": "NOAA PSL: dataset and index choices"
+    },
+    "basis": "Existing historical chart scope and archival comparisons; no new analogue skill or regional prediction asserted."
+  },
+  {
+    "path": "/faq/",
+    "title": "Which “70% chance” question are you asking?",
+    "kind": "Question-matching exercise",
+    "prompt": "A headline says “70% chance,” but omits what the percentage describes. Could it mean El Niño, a warm winter category, or rain tomorrow?",
+    "answer": "Those are different events. A phase forecast names the tropical Pacific state and target season. A regional outlook names a place, temperature or precipitation category, and valid period. A local rain forecast concerns precipitation at the forecast location and time.",
+    "reason": "One percentage cannot be copied between them. Even a 70% El Niño forecast does not provide a 70% chance of above-normal precipitation in California, much less a 70% chance of rain on a trip. The two hypothetical 70s have no implied numerical relationship.",
+    "action": "Before sharing an answer, complete this sentence: “A [source issue] forecast assigns [probability] to [event] for [place, if applicable] during [target].” If the event or target is missing, find it in the original product before interpreting the number.",
+    "next": {
+      "href": "/methodology/#source-hierarchy-heading",
+      "label": "Choose the source for the actual question"
+    },
+    "source": {
+      "href": "https://www.cpc.ncep.noaa.gov/products/predictions/long_range/",
+      "label": "CPC: regional outlook products"
+    },
+    "basis": "Existing FAQ and forecast-horizon explanations; hypothetical headline, not a new forecast."
+  },
+  {
+    "path": "/methodology/",
+    "title": "How can I reproduce a comparison without changing its meaning?",
+    "kind": "Reproducibility workflow",
+    "prompt": "Save the two source records you want to compare before calculating a change. Identify whether each row is an observation, a seasonal index or a probability forecast.",
+    "answer": "Record source URL, retrieval date, data vintage if available, units, baseline, geography and valid window. For a forecast also save the issue and target year. Compare corresponding rows; a later retrieval of a revised observation differs from a newly issued forecast.",
+    "reason": "Leave unavailable values missing. Inserting zero changes both the apparent level and the calculated change. Likewise, a shorter new record does not erase the end of an older archive: establish what coverage is present before aligning or averaging rows.",
+    "action": "Keep the original files alongside your calculation and label any revision. For ENSOLens exports, read the series or issue labels rather than merging weekly SST, seasonal RONI and phase probabilities into a single column. That record makes a later correction reproducible.",
+    "next": {
+      "href": "/learn/how-enso-is-observed/",
+      "label": "Trace the measurement and analysis steps"
+    },
+    "source": {
+      "href": "https://psl.noaa.gov/enso/data.html",
+      "label": "NOAA PSL: dataset methods and coverage"
+    },
+    "basis": "Existing export/source validation architecture; no change to runtime or data parsing."
+  },
+  {
+    "path": "/winter-outlook/",
+    "title": "Does a wet category mean the same rainfall total everywhere?",
+    "kind": "Regional-threshold exercise",
+    "prompt": "Imagine two locations with different seasonal precipitation distributions. Their invented upper-tercile boundaries are 2 inches and 20 inches. Each outlook assigns 50% to its own above-normal category.",
+    "answer": "The probabilities are equal, but the amount needed to enter each category is different. The forecast does not assign both places the same total, nor does 50% mean half of either boundary or 50% more precipitation. Category thresholds come from each location’s reference distribution.",
+    "reason": "These boundaries and odds are invented, not values read from the preserved CPC maps. Even knowing a boundary would not give the expected total or the probability of exceeding a particular flood threshold. The category’s wettest outcomes can span a broad range.",
+    "action": "Use the seasonal map for category odds and a suitable local precipitation product for an amount question. For snow, retain the separate temperature, elevation and snow-level evidence; rainfall-category shading does not supply a resort snowfall total.",
+    "next": {
+      "href": "/learn/climate-normals-and-anomalies/",
+      "label": "Understand the local reference behind normal"
+    },
+    "source": {
+      "href": "https://www.cpc.ncep.noaa.gov/products/predictions/long_range/",
+      "label": "CPC: regional seasonal outlooks"
+    },
+    "basis": "Existing tercile interpretation; two invented thresholds, no new regional outlook or map change."
+  },
+  {
+    "path": "/impacts/",
+    "title": "Which regional guide fits a mountain trip or a water question?",
+    "kind": "Decision workflow",
+    "prompt": "A winter trip and a spring water-supply decision may concern the same mountain range, but they need different evidence. Choose the question before selecting an ENSO tendency.",
+    "answer": "For a trip, use the destination’s elevation, short-range weather, road conditions and resort operations. For water supply, follow basin SWE, precipitation, runoff and the relevant operator’s assessment. A resort snowfall report cannot stand in for basin water storage.",
+    "reason": "Start with the California guide for rain–snow partition and SWE reading, or the Northwest guide for lowland versus mountain conditions and snow drought. Use the winter outlook for the named monthly or seasonal target. The guides explain those links; they do not issue access or safety advice.",
+    "action": "Write down the location, decision date and variable you need. If the available forecast covers another place, elevation or period, move to the relevant local source instead of extending a broad ENSO statement to fill the gap.",
+    "next": {
+      "href": "/winter-outlook/#forecast-horizon-heading",
+      "label": "Choose monthly, seasonal or local guidance"
+    },
+    "source": {
+      "href": "https://www.weather.gov/mhx/ensowhat",
+      "label": "NWS: ENSO tendencies and limitations"
+    },
+    "basis": "Existing regional reading paths; preserves impacts title/description experiment and no new local claims."
+  },
+  {
+    "path": "/learn/",
+    "title": "Check a headline in three passes",
+    "kind": "Learning workflow",
+    "prompt": "Take a headline such as “Pacific warming means a wetter winter.” It contains a measurement, a proposed link and an outcome claim. Check each part separately.",
+    "answer": "First identify the measurement: which Niño box, index, period and baseline? Use the region, anomaly and observing guides. Next identify the forecast: a model trajectory, a phase probability or a regional category? Use the plume guide and the dated forecast.",
+    "reason": "Finally inspect the decision: which region, season and variable does “wetter” describe? Follow the teleconnection and water-store guides, then the regional outlook. A valid ocean measurement does not, by itself, establish the last step of that chain.",
+    "action": "You do not need to read every guide in order. Begin at the unsupported link in the headline. Return to the dashboard for current observations and to the relevant official local service for a specific event; the learning library provides methods rather than another live feed.",
+    "next": {
+      "href": "/learn/nino-regions-explained/",
+      "label": "Start by identifying the measured region"
+    },
+    "source": {
+      "href": "https://psl.noaa.gov/enso/data.html",
+      "label": "NOAA PSL: measurements and indices"
+    },
+    "basis": "Existing guide coverage, reorganized around a distinct headline-audit task; no new scientific finding."
+  }
+]

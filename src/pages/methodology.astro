@@ -1,4 +1,5 @@
 ---
+import ReadingCase from '../components/ReadingCase.astro';
 import ContentFigure from '../components/ContentFigure.astro';
 import Layout from '../layouts/Layout.astro';
 import { urls } from '../lib/enso';
@@ -41,6 +42,7 @@ const sources = [
     <section class="method-section" aria-labelledby="source-hierarchy-heading"><span class="eyebrow">04 / READING ORDER</span><h2 id="source-hierarchy-heading">Which source should answer which question?</h2><div class="explanation-grid"><div><h3>What is happening now?</h3><p>Use the dated CPC discussion, weekly observation and source-health status. These products describe assessment, observation and retrieval state separately.</p></div><div><h3>What may happen by season?</h3><p>Use CPC phase probabilities and regional seasonal outlooks with their issue date and target period. Keep model plumes and official probabilities as separate products.</p></div><div><h3>What should I do today?</h3><p>Use the local National Weather Service forecast and warnings. ENSO context can explain background odds, but it cannot supply storm timing, road conditions or a safety instruction.</p></div></div><p class="body-copy">Following this order prevents an older background article or a regional tendency from silently replacing a current official product.</p></section>
     <div class="source-callout"><ShieldCheck size={22} /><div><strong>Independent, with original sources one click away.</strong><p>ENSOLens republishes official data with independent presentation and context. It is not affiliated with NOAA, CPC, or the U.S. government. See <a href="/about/">publisher information</a> and <a href="/privacy/">privacy</a>.</p></div></div>
     <section class="lifecycle-section"><h2>Explore the science</h2><p class="body-copy"><a href="/learn/how-enso-is-observed/">How buoys, satellites and analyses observe ENSO</a> · <a href="/learn/">All ENSO learning guides</a></p></section>
+    <ReadingCase path="/methodology/" />
   </div>
 </Layout>
 <style>

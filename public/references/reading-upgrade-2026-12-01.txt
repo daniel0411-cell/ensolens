@@ -1,0 +1,20 @@
+ENSOLens twenty-page reading upgrade — checked December 1, 2026 (Asia/Shanghai)
+
+Fresh primary-source browser verification:
+https://psl.noaa.gov/enso/data.html
+Undated page, observed December 1. Distinguishes SST analyses/grids/coverage/time steps, Niño boxes, SOI and other variables. No current numerical observation copied.
+
+https://www.weather.gov/mhx/ensowhat
+Undated page, observed December 1. Coupled ocean/atmosphere definition, neutral scope and broad seasonal circulation tendencies. No deterministic local forecast inferred.
+
+https://www.cpc.ncep.noaa.gov/products/predictions/long_range/
+Observed December 1. Official product directory distinguishes monthly and seasonal targets, including DJF 2026–27 and JFM 2027. Directory footer is not an outlook issue date. No new forecast contours transcribed.
+
+https://www.cpc.ncep.noaa.gov/products/predictions/multi_season/13_seasonal_outlooks/color/shortlegend.gif
+Opened from official directory and read visually December 1. Original 600×444 legend describes above/near/below categories; EC gives 33.3% to each. Viewed only, not republished as new asset.
+
+Research route: browser search then primary-source pages. An initial search result for /products/predictions/long_range/smt.php?lead=1 displayed AMJ 2025; it was not used as a current forecast.
+
+All added numeric examples are invented ENSOLens teaching exercises: probability-point changes, alternative category sums, ratio denominators, local thresholds, area averaging, ensemble weights and seasonal means. They are not CPC forecasts or measurements. Other underlying guide sources retain their existing dated checks in guides.ts, teaching.ts and November reference records; this note does not claim they were all fetched again today.
+
+No new GSC/Bing measurements or search-result image outcomes were obtained. Existing imagery/provenance is retained. See CONTENT-UPGRADE-2026-12-01.md for the twenty-route audit and PROGRESS.md for actual release evidence.

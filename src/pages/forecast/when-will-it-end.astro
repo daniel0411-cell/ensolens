@@ -1,4 +1,5 @@
 ---
+import ReadingCase from '../../components/ReadingCase.astro';
 import ContentFigure from '../../components/ContentFigure.astro';
 import Layout from '../../layouts/Layout.astro';
 import DataNotice from '../../components/DataNotice.astro';
@@ -85,6 +86,7 @@ const questions = [
     <section class="lifecycle-section" aria-labelledby="lifecycle-faq"><h2 id="lifecycle-faq">Questions readers ask</h2>{questions.map(item => <div class="lifecycle-answer"><h3>{item.question}</h3><p class="body-copy">{item.answer}</p></div>)}</section>
     <section class="lifecycle-section"><h2>Sources and update policy</h2><p class="body-copy"><a href={urls.discussion}>NOAA CPC diagnostic discussion</a> · <a href={forecast.source}>CPC probability source</a> · <a href={urls.weekly}>Weekly SST anomalies</a> · <a href="https://www.climate.gov/enso">NOAA ENSO background</a></p><p class="body-copy">The table uses the same validated feed as the dashboard. Failed checks retain dated values and show a notice above. This page uses CPC probabilities; it does not merge them with an IRI model outlook. Review the explanation monthly; a new weekly observation does not change a monthly forecast’s issue date.</p></section>
     <p class="body-copy">When a forecast favors neutral, <a href="/forecast/enso-neutral/">here is what ENSO-neutral means for weather</a>.</p>
+    <ReadingCase path="/forecast/when-will-it-end/" />
   </div>
   <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: questions.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) }).replace(/</g, '\\u003c')} />
 </Layout>

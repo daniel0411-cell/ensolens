@@ -1,0 +1,27 @@
+---
+import cases from '../content/reading-cases.json';
+interface Props { path: string }
+const { path } = Astro.props;
+const entry = cases.find(item => item.path === path);
+---
+{entry && <section class="reading-case" aria-labelledby="reading-case-heading">
+  <span class="case-label">{entry.kind}</span>
+  <h2 id="reading-case-heading">{entry.title}</h2>
+  <p class="case-prompt">{entry.prompt}</p>
+  <p>{entry.answer}</p>
+  <p>{entry.reason}</p>
+  <h3>How to use this</h3><p>{entry.action}</p>
+  <p class="case-source">Background source: <a href={entry.source.href}>{entry.source.label}</a>. Original ENSOLens reading exercise; illustrative scenarios are not current observations or forecasts.</p>
+  <a class="case-next" href={entry.next.href}>{entry.next.label}<span aria-hidden="true"> →</span></a>
+</section>}
+<style>
+  .reading-case { margin:40px 0; padding:clamp(20px,3vw,32px); border:1px solid var(--line-strong); border-radius:12px; background:var(--card); min-width:0; }
+  .case-label { display:block; color:var(--green); font-size:13px; margin-bottom:12px; }
+  h2 { font-size:clamp(23px,3vw,29px); line-height:1.4; scroll-margin-top:110px; max-width:38ch; }
+  p { font-size:16px; line-height:1.9; max-width:75ch; margin:18px 0; color:var(--muted); overflow-wrap:anywhere; }
+  .case-prompt { color:var(--ink); }
+  h3 { font-size:18px; line-height:1.5; margin-top:24px; }
+  .case-source { font-size:14px; }
+  a { color:var(--green); text-decoration:underline; text-underline-offset:4px; overflow-wrap:anywhere; }
+  .case-next { display:inline-flex; align-items:center; min-height:44px; padding:8px 0; gap:6px; line-height:1.7; font-size:16px; }
+</style>

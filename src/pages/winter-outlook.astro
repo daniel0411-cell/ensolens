@@ -1,4 +1,5 @@
 ---
+import ReadingCase from '../components/ReadingCase.astro';
 import TopicNav from '../components/TopicNav.astro';
 import Layout from '../layouts/Layout.astro';
 import { ArrowUpRight, Thermometer, CloudRain, Snowflake, Info } from '@lucide/astro';
@@ -21,6 +22,7 @@ const maps = [
       { href:'#mjo-enso-heading', text:'MJO and ENSO' },
       { href:'#monthly-seasonal-heading', text:'December vs DJF' },
       { href:'#winter-verification-heading', text:'Check the outcome' },
+      { href:'#reading-case-heading', text:'Compare local thresholds' },
     ]} />
     <section class="lifecycle-section" aria-labelledby="december-update-heading">
       <span class="eyebrow">MONTHLY ISSUE NOVEMBER 30, 2026 · VALID DECEMBER 2026</span>
@@ -114,6 +116,7 @@ const maps = [
     </section>
     <div class="source-callout"><Info size={20} /><div><strong>Source and review dates</strong><p>NOAA / CPC seasonal discussion and maps issued November 19, 2026; checked and saved November 21, 2026. Target: DJF 2026–27; reference: 1991–2020. Next scheduled seasonal issue: December 17, 2026. The <a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/seasonal.php?lead=1" target="_blank" rel="noreferrer">CPC map selector</a> rolls forward; the copies above preserve this issue.</p></div><a href="https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus05.html" target="_blank" rel="noreferrer">CPC discussion <ArrowUpRight size={15} /></a></div>
     <p class="body-copy">More regional context: <a href="/impacts/">ENSO impact guides</a> · <a href="/impacts/pacific-northwest-winter/">Pacific Northwest snowpack</a> · <a href="/forecast/enso-neutral/">Neutral versus equal chances</a>.</p>
+    <ReadingCase path="/winter-outlook/" />
   </div>
 </Layout>
 <style>

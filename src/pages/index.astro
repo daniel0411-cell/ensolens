@@ -1,4 +1,5 @@
 ---
+import ReadingCase from '../components/ReadingCase.astro';
 import { oceanPageImage } from '../lib/images';
 import Layout from '../layouts/Layout.astro';
 import OceanMap from '../components/OceanMap.astro';
@@ -49,9 +50,9 @@ const target = snapshot.forecast.data.rows.find(row => row.season === 'DJF') ?? 
       <span class="eyebrow">CURRENT ENSO CONDITIONS · THREE DIFFERENT CLOCKS</span>
       <h2 id="status-reading-heading">Why can the ENSO indicators look different?</h2>
       <p class="body-copy">The official status is CPC's dated assessment of the coupled ocean and atmosphere. The weekly Niño 3.4 anomaly describes a shorter surface-temperature period, while seasonal RONI averages three months and adjusts for tropical-wide warming. Different periods and methods can give different values without a contradiction. A weekly rise or fall alone cannot confirm a new phase or a seasonal strength record.</p>
-      <p class="body-copy">The discussion shown here was issued {formatDate(discussion.issued)}; the weekly observation is dated {formatDate(weekly.date)}, and the phase forecast is issue {snapshot.forecast.data.issue}. A successful source check is a retrieval check, not a new bulletin or a new observation. The next discussion is scheduled for {formatDate(discussion.next)}; that schedule alone does not establish that it has been published.</p>
       <p class="body-copy">For what happens next, read <a href="/forecast/#reading-probabilities-heading">how the forecast probabilities work</a>. For the index definitions and baselines, see <a href="/methodology/#indices">weekly Niño 3.4 versus seasonal RONI</a>. Official assessment: <a href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml" target="_blank" rel="noreferrer">CPC ENSO discussion</a>.</p>
     </section>
+    <ReadingCase path="/" />
     <ForecastChart snapshot={snapshot} />
     <section class="impact-section">
       <div class="section-heading">

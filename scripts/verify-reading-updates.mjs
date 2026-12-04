@@ -17,6 +17,8 @@ export async function verifyReadingUpdates(browser, base, output) {
       assert.match(await revisionNote.innerText(), /Recent values may be revised/);
       assert.equal(await revisionNote.isVisible(), true);
       const revisionLink = revisionNote.getByRole('link', { name: 'About RONI revisions' });
+      assert.ok(await revisionLink.evaluate(el => getComputedStyle(el).textDecorationLine.includes('underline')), 'Revision link must be visibly identifiable');
+      assert.ok((await revisionLink.boundingBox()).height >= 24);
       await revisionLink.click();
       await page.waitForURL('**/methodology/#index-worked-example-heading');
       assert.match(await page.locator('#index-worked-example-heading').locator('..').innerText(), /up to two months/);

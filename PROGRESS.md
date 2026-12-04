@@ -2,6 +2,12 @@
 
 Updated: 2026-12-04 (Asia/Shanghai)
 
+## Twenty further content directions — December 4 (research only)
+
+- Audited existing coverage against the December 1 twenty-page upgrade and released December 4 SON work. Saved exactly twenty scoped opportunities in `CONTENT-BACKLOG-2026-12-04.md`, with existing coverage, incremental reader value, targets, evidence gates, useful materials and effort estimates. Seven connected snow/AR/product-reading questions form the suggested first batch; unverified mechanisms, future official releases and evidence-led search/navigation work are separately labeled.
+- Background browser research directly checked NOAA PSL MJO/AR/diversity, NRCS monitoring products, WPC ERO and NWS/WPC probabilistic precipitation definitions. Recorded source URLs, observed publication/product dates, retrieval date and limits. No new GSC/Bing report, search-volume claim, current local weather assessment or independent interpretation review. Several candidates explicitly need further primary-source methods checks before writing.
+- Planning/documentation only: no application changes, lastmod refresh, deployment or new recurring publishing workload. Production remains application `81cda53`, Cloudflare version `d19ef850-a7c7-4955-b188-a9019803ebf8`. Documentation acceptance checks only; application release checks were not rerun for this plan.
+
 ## SON comparison and revision notice — December 4 (released)
 
 - Owner approved the bounded two-page update and release. Fetched GitHub master; no incoming commits. Added a separately dated SON 2026 comparison with 1982/1997/2015 to historical, preserving the November 19 ASO example; added a nearby RONI revision notice/link on home. Source extract: `public/references/son-comparison-2026-12-04.txt`. Only home/historical sitemap dates advance. Existing image mappings and title experiments remain unchanged; no new asset or recurring manual feed.

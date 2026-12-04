@@ -2,6 +2,12 @@
 
 Updated: 2026-12-04 (Asia/Shanghai)
 
+## SON comparison and revision notice — December 4 (local checkpoint)
+
+- Owner approved the bounded two-page update and release. Fetched GitHub master; no incoming commits. Added a separately dated SON 2026 comparison with 1982/1997/2015 to historical, preserving the November 19 ASO example; added a nearby RONI revision notice/link on home. Source extract: `public/references/son-comparison-2026-12-04.txt`. Only home/historical sitemap dates advance. Existing image mappings and title experiments remain unchanged; no new asset or recurring manual feed.
+- Independent read-only review against preserved source evidence and current diff found no blocking scientific/arithmetic issue. Adopted its wording precision improvement: matching rounded index values do not prove identical unrounded index values. Review did not independently retrieve NOAA, inspect rendering or run checks. Prior background-browser evidence is recorded in the opportunity/source notes.
+- An initial gate run passed types (zero errors/warnings, two existing hints), all 26 tests and 21 asset checks; intentionally stopped during build to incorporate review wording and commit before release. It uploaded nothing. Complete release gate and live verification remain pending at this checkpoint.
+
 ## Content opportunities researched — December 4, 2026
 
 - Background browser checks confirmed healthy production feeds and SON 2026 RONI +2.2°C already live. Direct CPC ERSSTv6/1991–2020 table reading supplies a new same-SON historical comparison: 1982 +2.0, 1997 +2.2, 2015 +2.0, 2026 +2.2°C, at displayed precision. Existing historical ASO snapshot remains a valid dated example. Recommended a concise SON addition and placing the existing provisional-data caveat next to the homepage seasonal card.

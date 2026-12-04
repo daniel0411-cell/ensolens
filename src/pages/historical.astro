@@ -70,6 +70,24 @@ const payload = JSON.stringify({ current: view.current, currentYear, benchmarks 
       <p class="figure-note">These tables use the same values as the chart and CSV download. The current curve follows the validated feed; the four stored benchmarks retain the November 12, 2026 source check described below. This is a selected five-year view, not the full weekly archive or a complete event catalogue. Use the <a href="#comparison-heading">source and coverage summary</a> for the official full file, and the <a href="#same-season-heading">separate ASO table</a> for a like-season RONI comparison. Tables work without JavaScript.</p>
     </section>
 
+    <section class="method-section" aria-labelledby="son-comparison-heading">
+      <span class="eyebrow">FIXED SEASONAL SNAPSHOT · CHECKED DECEMBER 4, 2026</span>
+      <h2 id="son-comparison-heading">How does SON 2026 compare with 1982, 1997 and 2015?</h2>
+      <p class="body-copy">Compare September–November (SON) in each year using CPC's ERSSTv6 Relative Oceanic Niño Index (RONI), with the same 1991–2020 reference. These are three-month observations, separate from the weekly curves above and the ASO example below.</p>
+      <div class="table-container" role="region" aria-label="September–November RONI comparison" tabindex="0"><table class="data-table son-example">
+        <caption>Selected SON RONI values, as checked December 4, 2026</caption>
+        <thead><tr><th scope="col">Year</th><th scope="col">SON RONI</th><th scope="col">Reading</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1982</th><td>+2.0°C</td><td>Selected historical season</td></tr>
+          <tr><th scope="row">1997</th><td>+2.2°C</td><td>Selected historical season</td></tr>
+          <tr><th scope="row">2015</th><td>+2.0°C</td><td>Selected historical season</td></tr>
+          <tr><th scope="row">2026</th><td>+2.2°C</td><td>Recent estimate; subject to revision</td></tr>
+        </tbody>
+      </table></div>
+      <p class="body-copy">At the table's displayed 0.1°C precision, SON 2026 matches SON 1997 and is 0.2°C above the selected 1982 and 2015 values. Matching rounded values does not establish identical unrounded index values. This selected sample does not establish an all-time ranking, the eventual event peak or the same winter rainfall and snow outcomes.</p>
+      <p class="figure-note">Source: <a href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/">CPC RONI table and method notes</a>; <a href="/references/son-comparison-2026-12-04.txt">preserved values, retrieval date and limitations</a>. CPC notes that recent values may change for up to two months after first posting because of filtering. December 4 is our source-check date, not a verified publication date. This fixed comparison does not update with the live dashboard.</p>
+    </section>
+
     <section class="method-section" aria-labelledby="same-season-heading">
       <span class="eyebrow">FIXED SEASONAL SNAPSHOT · CHECKED NOVEMBER 19, 2026</span>
       <h2 id="same-season-heading">How does ASO 2026 compare with earlier El Niño years?</h2>

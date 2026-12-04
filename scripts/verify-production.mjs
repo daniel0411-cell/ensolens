@@ -23,6 +23,8 @@ for (const path of paths) {
     assert.match($('.page-intro p').text(), /NOAA CPC reports .+ discussion\..+Niño 3.4.+Next scheduled discussion:/);
     assert.equal($('.sister-project-banner').length, 0);
     assert.equal($('#status-reading-heading').length, 1);
+    assert.match($('.roni-estimate-note').text(), /Recent values may be revised/);
+    assert.equal($('.roni-estimate-note a').attr('href'), '/methodology/#index-worked-example-heading');
     assert.equal($('a[href="/forecast/#reading-probabilities-heading"]').length, 1);
     assert.equal($('.scenario-card a[href="/impacts/california-snow-vs-rain/"]').length, 1);
     assert.equal($('.scenario-card a[href="/hurricane-connection/"]').length, 0);
@@ -170,6 +172,10 @@ for (const path of paths) {
     assert.match($('main').text(), /AI assistance/);
   }
   if (path === '/historical/') {
+    assert.equal($('#son-comparison-heading').length, 1);
+    assert.deepEqual($('.son-example tbody tr').toArray().map(row => [$(row).find('th').text(), $(row).find('td').first().text()]), [['1982','+2.0°C'],['1997','+2.2°C'],['2015','+2.0°C'],['2026','+2.2°C']]);
+    assert.match($('.son-example caption').text(), /December 4, 2026/);
+    assert.equal($('a[href="/references/son-comparison-2026-12-04.txt"]').length, 1);
     assert.equal($('#same-season-heading').length, 1);
     assert.equal($('#enso-frequency-heading').length, 1);
     assert.equal($('#event-years-heading').length, 1);
@@ -294,7 +300,7 @@ for (const entry of sitemapXml('url').toArray()) {
 }
 for (const path of paths) {
   const entry = sitemapXml('url').filter((_, element) => sitemapXml(element).find('loc').text() === host + path);
-  const expected = readingCases.some(item => item.path === path) || ['/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-12-01' : '2026-11-13';
+  const expected = ['/', '/historical/'].includes(path) ? '2026-12-04' : readingCases.some(item => item.path === path) || ['/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-12-01' : '2026-11-13';
   assert.equal(entry.find('lastmod').text(), expected, path);
 }
 const missing = await request('/missing-page-check/');

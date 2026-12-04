@@ -13,8 +13,29 @@ export async function verifyReadingUpdates(browser, base, output) {
       assert.ok(comparison.includes(previous.anomaly.toFixed(1)));
       assert.ok(comparison.includes((latest.anomaly - previous.anomaly).toFixed(1)));
       assert.ok((await page.locator('.page-intro p').innerText()).startsWith('NOAA CPC reports '));
+      const revisionNote = page.locator('.roni-estimate-note');
+      assert.match(await revisionNote.innerText(), /Recent values may be revised/);
+      assert.equal(await revisionNote.isVisible(), true);
+      const revisionLink = revisionNote.getByRole('link', { name: 'About RONI revisions' });
+      await revisionLink.click();
+      await page.waitForURL('**/methodology/#index-worked-example-heading');
+      assert.match(await page.locator('#index-worked-example-heading').locator('..').innerText(), /up to two months/);
+      assert.ok((await page.locator('#index-worked-example-heading').boundingBox()).y >= 90);
+      await page.goto(base + '/', { waitUntil: 'networkidle' });
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
       await page.screenshot({ path: fileURLToPath(new URL(`reading-home-${width}.png`, output)) });
+      await page.goto(base + '/historical/#son-comparison-heading', { waitUntil: 'networkidle' });
+      const son = page.locator('[aria-labelledby="son-comparison-heading"]');
+      assert.deepEqual(await son.locator('tbody tr').evaluateAll(rows => rows.map(row => [row.cells[0].textContent, row.cells[1].textContent])), [['1982','+2.0°C'],['1997','+2.2°C'],['2015','+2.0°C'],['2026','+2.2°C']]);
+      assert.match(await son.innerText(), /September–November \(SON\)/);
+      assert.match(await son.innerText(), /1991–2020/);
+      assert.match(await son.innerText(), /not establish an all-time ranking/);
+      assert.ok((await page.locator('#son-comparison-heading').boundingBox()).y >= 90);
+      const sourceResponse = await page.request.get(base + '/references/son-comparison-2026-12-04.txt');
+      assert.equal(sourceResponse.status(), 200);
+      assert.match(await sourceResponse.text(), /2026 \+2.2/);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+      await page.screenshot({ path: fileURLToPath(new URL(`reading-son-${width}.png`, output)) });
       await page.goto(base + '/historical/#weekly-lookup-heading', { waitUntil: 'networkidle' });
       const data = JSON.parse(await page.locator('#analog-data').textContent());
       const series = [{ year: data.currentYear, weeks: data.current }, ...data.benchmarks.map(b => ({ year: b.id, weeks: b.weeks }))];
@@ -58,6 +79,8 @@ export async function verifyReadingUpdates(browser, base, output) {
   try {
     const page = await context.newPage();
     await page.goto(base + '/historical/');
+    assert.equal(await page.locator('.son-example tbody tr').count(), 4);
+    assert.equal(await page.locator('.son-example tbody tr').first().isVisible(), true);
     for (const details of await page.locator('.weekly-year').all()) {
       await details.locator('summary').click();
       assert.ok(await details.locator('tbody tr').count() > 0);

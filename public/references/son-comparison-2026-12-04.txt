@@ -1,0 +1,39 @@
+ENSOLens: fixed SON RONI comparison
+Source checked: December 4, 2026 (Asia/Shanghai), using the background in-app browser.
+Official source: https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/
+Source publication time: not established; check date is not publication date.
+Target observation window: September-November (SON) of each stated year.
+Dataset: CPC ERSSTv6 Relative Oceanic Nino Index (RONI).
+Baseline: 1991-2020.
+
+Focused source method extract:
+"3 month running mean of ERSST.v6 SST anomalies in the Nino 3.4 region
+(5N-5S, 120-170W) with average tropical mean (20N-20S) SST anomalies
+subtracted. The difference is then adjusted so the variance equals the
+original Nino 3.4 index" (geographical symbols normalized to ASCII).
+The source says the page is updated by the fifth of each month and recent
+RONI values may change for up to two months after initial posting because
+of the high frequency filter. Recent values should be considered estimates.
+
+Selected rows as read, column order:
+Year DJF JFM FMA MAM AMJ MJJ JJA JAS ASO SON OND NDJ
+1982 0.1 0.2 0.2 0.5 0.7 0.8 0.9 1.1 1.6 2.0 2.2 2.4
+1997 -0.2 0.0 0.2 0.5 0.8 1.2 1.5 1.8 2.1 2.2 2.3 2.3
+2015 0.5 0.5 0.6 0.7 0.9 1.0 1.3 1.5 1.8 2.0 2.2 2.3
+2026 -0.9 -0.8 -0.4 0.0 0.5 1.0 1.4 1.7 2.0 2.2 [blank] [blank]
+
+SON values (degrees Celsius):
+1982 +2.0; 1997 +2.2; 2015 +2.0; 2026 +2.2.
+At displayed 0.1-degree precision: 2026 matches 1997; it is 0.2 above
+the selected 1982/2015 SON readings. Matching rounded values is not proof
+of identical unrounded index values. This is a selected sample, not a full
+historical ranking or a statistical significance assessment. It cannot establish
+the peak of the ongoing episode or matching regional weather impacts.
+No comparison of two SON data vintages was made; no revision is claimed.
+
+Publication scope:
+Keep this comparison fixed and explicitly dated. Preserve the separately
+dated ASO example and its original values. Dashboard values continue to use
+the validated feed, not these saved teaching rows. The homepage revision
+notice repeats the source limitation; it does not imply a source error or
+that a particular reported value has already changed.

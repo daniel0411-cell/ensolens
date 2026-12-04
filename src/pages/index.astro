@@ -37,7 +37,7 @@ const target = snapshot.forecast.data.rows.find(row => row.season === 'DJF') ?? 
         </div>
       </div>
       <div class="numeric-stat"><div class="stat-label">WEEKLY NIÑO 3.4</div><div class="stat-value">{signed(weekly.anomaly)}<span>°C</span></div><p>Week centered {formatDate(weekly.date)}</p><p class="weekly-comparison"><span class="change-pill">{signed(Number((weekly.anomaly - priorWeek.anomaly).toFixed(1)))}°C</span> versus {signed(priorWeek.anomaly)}°C on {formatDate(priorWeek.date)}</p></div>
-      <div class="numeric-stat"><div class="stat-label">SEASONAL RONI</div><div class="stat-value">{signed(roni.value)}<span>°C</span></div><p>{seasonLabel(roni)} · three-month index <a href="/methodology/#indices" aria-label="Learn about the seasonal RONI index"><ArrowUpRight size={13} /></a></p></div>
+      <div class="numeric-stat"><div class="stat-label">SEASONAL RONI</div><div class="stat-value">{signed(roni.value)}<span>°C</span></div><p>{seasonLabel(roni)} · three-month index <a href="/methodology/#indices" aria-label="Learn about the seasonal RONI index"><ArrowUpRight size={13} /></a></p><p class="roni-estimate-note">Recent values may be revised. <a href="/methodology/#index-worked-example-heading">About RONI revisions</a></p></div>
       <div class="outlook-stat"><div class="stat-label">{target.season} EL NIÑO PROBABILITY</div><div class="stat-value">{target.nino}<span>%</span><span class="probability-mini"><i style={{ right: 0, width: target.nino + '%' }}></i></span></div><p>{seasonLabel(target)} · issue {snapshot.forecast.data.issue}</p></div>
     </section>
     <nav class="next-steps" aria-label="Explore ENSO questions">

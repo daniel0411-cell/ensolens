@@ -1,6 +1,12 @@
 # ENSOLens Delivery Status
 
-Updated: 2026-12-01 (Asia/Shanghai)
+Updated: 2026-12-04 (Asia/Shanghai)
+
+## Content opportunities researched — December 4, 2026
+
+- Background browser checks confirmed healthy production feeds and SON 2026 RONI +2.2°C already live. Direct CPC ERSSTv6/1991–2020 table reading supplies a new same-SON historical comparison: 1982 +2.0, 1997 +2.2, 2015 +2.0, 2026 +2.2°C, at displayed precision. Existing historical ASO snapshot remains a valid dated example. Recommended a concise SON addition and placing the existing provisional-data caveat next to the homepage seasonal card.
+- Official weekly file still ends November 25; current discussion remains November 12 with December 10 scheduled next. Monthly regional discussion remains the November 30 issue already incorporated December 1. No new weekly trend or regional release claimed. Evidence, URLs, dates, limitations, estimates and next priorities: `CONTENT-OPPORTUNITIES-2026-12-04.md`.
+- Research/documentation only: no application edits, date refreshes, deployment, fresh GitHub fetch, signed-in GSC/Bing measurement or independent scientific review. Suggested search-experiment measurement before another title change. Application tests were not run for this documentation-only checkpoint; December 1 remains the latest recorded website release.
 
 ## Twenty-page upgrade released — December 1, 2026
 

@@ -9,6 +9,7 @@ import { seasonLabel, formatDate, urls } from '../../lib/enso';
 const { snapshot, stale } = await getData(env);
 const forecast = snapshot.forecast.data;
 const firstNeutralLead = forecast.rows.find(row => row.neutral > row.nino && row.neutral > row.nina);
+const firstNinaLead = forecast.rows.find(row => row.nina > row.nino && row.nina > row.neutral);
 const weekly = snapshot.weekly.data.at(-1)!;
 const questions = [
   { question: 'Does one cooler week confirm that El Niño has peaked?', answer: 'No. Weekly variability and later revisions can change the picture. Compare subsequent observations in the same dataset, and distinguish the warmest individual week from the peak three-month seasonal index.' },
@@ -18,9 +19,9 @@ const questions = [
 ---
 <Layout title="When will El Niño peak and end?" active="forecast" description="Separate the ocean-temperature peak, the official return to neutral and regional impacts. Read current NOAA probabilities with their dates and spring forecast uncertainty.">
   <div class="page-shell subpage lifecycle-page">
-    <div class="page-intro"><div><span class="eyebrow">ENSO LIFECYCLE · EDITORIAL REVIEW NOVEMBER 25, 2026</span><h1>When will El Niño<br /><span>peak and end?</span></h1><p>Separate the ocean peak, the official phase transition and regional impacts. Read the current outlook alongside the evidence needed to judge a change.</p></div></div>
+    <div class="page-intro"><div><span class="eyebrow">ENSO LIFECYCLE · EDITORIAL REVIEW DECEMBER 12, 2026</span><h1>When will El Niño<br /><span>peak and end?</span></h1><p>Separate the ocean peak, the official phase transition and regional impacts. Read the current outlook alongside the evidence needed to judge a change.</p></div></div>
     <DataNotice stale={stale} />
-    <p class="body-copy lifecycle-current-answer">{firstNeutralLead ? `In CPC issue ${forecast.issue}, neutral first leads the published categories in ${seasonLabel(firstNeutralLead)}: ${firstNeutralLead.neutral}% neutral, ${firstNeutralLead.nino}% El Niño and ${firstNeutralLead.nina}% La Niña. This is a seasonal window, not an exact end date.` : `CPC issue ${forecast.issue} does not show a season in which neutral is the sole leading category. The published horizon cannot establish an exact end date.`}</p>
+    <p class="body-copy lifecycle-current-answer">{firstNeutralLead ? `In CPC issue ${forecast.issue}, neutral first leads the published categories in ${seasonLabel(firstNeutralLead)}: ${firstNeutralLead.neutral}% neutral, ${firstNeutralLead.nino}% El Niño and ${firstNeutralLead.nina}% La Niña.` : `CPC issue ${forecast.issue} does not show a season in which neutral is the sole leading category.`}{firstNinaLead ? ` Later in the published horizon, La Niña first leads in ${seasonLabel(firstNinaLead)} (${firstNinaLead.nina}% La Niña, ${firstNinaLead.neutral}% neutral and ${firstNinaLead.nino}% El Niño).` : ''} These are overlapping three-month windows across the spring predictability barrier, not exact transition dates.</p>
     <nav aria-label="Lifecycle topics" class="lifecycle-topics"><a href="#current-outlook-heading">Current seasonal table</a> · <a href="#model-timing-heading">Comparing November forecasts</a> · <a href="#monitoring-change-heading">Evidence of weakening</a> · <a href="#spring-barrier-heading">Spring uncertainty</a> · <a href="#double-dip-heading">Multi-winter events</a></nav>
     <section class="lifecycle-section">
       <h2>Start with the official assessment.</h2>

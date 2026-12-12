@@ -1,0 +1,41 @@
+ENSOLens dated source extract — not an official NOAA archive
+Issue: CPC ENSO Diagnostics Discussion, December 10, 2026
+Checked: December 12, 2026. Target periods retain their original years.
+Original rolling sources (may advance to a later issue):
+https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml
+https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/strengths/
+https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/
+https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/outlook/
+
+Short discussion extract: "El Niño Advisory"
+Synopsis extract: "A strong-to-very strong El Niño is likely through January-March 2027
+(remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring."
+ENSOLens transcription/summary: odds in the ENSO strength outlook are nearly unchanged
+compared to November, while chances of reaching or exceeding +2.5°C in RONI have decreased
+to 1 in 4 in the November-January (NDJ 2026–27) season. Next discussion scheduled for
+January 14, 2027. This is a forecast, not an observed record or a local-impact probability.
+
+December 2026 strength product — unconditional probabilities, percent
+Three-month RONI; 1991–2020 base period.
+Target,weak (0.5 to <1.0),moderate (1.0 to <1.5),strong (1.5 to <2.0),very strong (>=2.0),all El Niño
+NDJ 2026–27,0,0,4,96,100
+DJF 2026–27,0,1,22,77,100
+JFM 2027,1,18,49,32,100
+Published 0% is approximate, not absolute impossibility.
+
+December 2026 phase product — percent
+Target,La Niña,neutral,El Niño
+AMJ 2027,1,58,41
+MJJ 2027,12,72,16
+JJA 2027,35,58,7
+JAS 2027,51,44,5
+
+December 2026 RONI outlook percentiles (degrees C)
+Season,5th,15th,25th,50th,75th,85th,95th
+NDJ 2026–27,1.97,2.10,2.17,2.31,2.45,2.53,2.65
+DJF 2026–27,1.65,1.85,1.97,2.20,2.42,2.55,2.75
+JFM 2027,1.16,1.39,1.52,1.77,2.02,2.16,2.38
+
+Selection preserves only the statements and values used by ENSOLens, not the full
+source documents. NOAA/CPC remain the issuing institutions; this text was prepared
+by ENSOLens. The website's live chart can advance independently of this reference.

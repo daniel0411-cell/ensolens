@@ -131,20 +131,20 @@ try {
     const noticeBounds = await nextRelease.boundingBox();
     assert.ok(noticeBounds && noticeBounds.x >= 0 && noticeBounds.x + noticeBounds.width <= width + 1);
     assert.ok(await page.locator('#probability-heading').evaluate(el=>el.getBoundingClientRect().top + scrollY < 1250), 'Core chart must follow compact summary');
-    assert.ok(await page.locator('#probability-heading').evaluate(el=>!!(el.compareDocumentPosition(document.querySelector('#november-update-heading')) & Node.DOCUMENT_POSITION_FOLLOWING)));
+    assert.ok(await page.locator('#probability-heading').evaluate(el=>!!(el.compareDocumentPosition(document.querySelector('#december-update-heading')) & Node.DOCUMENT_POSITION_FOLLOWING)));
     for(const a of await page.locator('.forecast-contents a').all()) assert.equal(await page.locator(await a.getAttribute('href')).count(),1);
     const forecastData = JSON.parse(await page.locator('#forecast-data').textContent());
     assert.equal(await page.getByRole('complementary', {name:'What changed in this issue?'}).count(),1);
     assert.match(await page.locator('.revision-summary').innerText(), /identical seasonal targets, across all three ENSO phases/);
     await page.locator('.revision-summary').screenshot({path:fileURLToPath(new URL('forecast-revisions-'+width+'.png',output))});
-    assert.match(await page.locator('#strength-table caption').innerText(), /November 2026.*dated reference/);
-    assert.equal(await page.locator('#strength-table tbody tr').count(), 2);
-    assert.equal(await page.locator('#november-update-heading').count(), 1);
-    assert.deepEqual(await page.locator('#strength-table tbody td').allTextContents(), ['0%', '2%', '19%', '79%', '100%', '3%', '18%', '44%', '35%', '100%']);
-    await page.locator('#november-update-heading').evaluate(el => el.scrollIntoView());
-    assert.ok((await page.locator('#november-update-heading').boundingBox()).y >= 90);
-    await page.screenshot({ path: fileURLToPath(new URL('november-update-' + width + '.png', output)), fullPage: false });
-    await page.locator('section[aria-labelledby="strength-heading"]').screenshot({ path: fileURLToPath(new URL('november-strength-' + width + '.png', output)) });
+    assert.match(await page.locator('#strength-table caption').innerText(), /December 2026.*dated reference/);
+    assert.equal(await page.locator('#strength-table tbody tr').count(), 3);
+    assert.equal(await page.locator('#december-update-heading').count(), 1);
+    assert.deepEqual(await page.locator('#strength-table tbody td').allTextContents(), ['0%', '0%', '4%', '96%', '100%', '0%', '1%', '22%', '77%', '100%', '1%', '18%', '49%', '32%', '100%']);
+    await page.locator('#december-update-heading').evaluate(el => el.scrollIntoView());
+    assert.ok((await page.locator('#december-update-heading').boundingBox()).y >= 90);
+    await page.screenshot({ path: fileURLToPath(new URL('december-update-' + width + '.png', output)), fullPage: false });
+    await page.locator('section[aria-labelledby="strength-heading"]').screenshot({ path: fileURLToPath(new URL('december-strength-' + width + '.png', output)) });
     await page.evaluate(() => window.scrollTo(0, 0));
 
     if (width === 390) {

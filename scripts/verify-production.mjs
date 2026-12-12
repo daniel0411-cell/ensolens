@@ -132,16 +132,17 @@ for (const path of paths) {
     assert.equal($('section[aria-labelledby="wmo-record-heading"] a[href="https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts"]').length, 1);
     assert.equal($('#super-el-nino-heading').text(), 'What is a super El Niño?');
     assert.equal($('h1').text(), 'El Niño & La Niña forecast.');
-    assert.ok(html.indexOf('id="probability-heading"') < html.indexOf('id="november-update-heading"'));
-    assert.equal($('a[href="/references/cpc-november-2026.txt"]').length,2);
+    assert.ok(html.indexOf('id="probability-heading"') < html.indexOf('id="december-update-heading"'));
+    assert.equal($('a[href="/references/cpc-december-2026.txt"]').length, 2);
     const current = JSON.parse($('#forecast-data').text()).current;
     const target = current.rows.find(row => row.season === 'DJF') ?? current.rows[0];
     assert.ok($('.page-intro p').text().includes(`${target.nino}% El Niño, ${target.neutral}% neutral and ${target.nina}% La Niña`));
-    assert.match($('#strength-table caption').text(), /November 2026.*dated reference/);
-    assert.equal($('#strength-table tbody tr').length, 2);
-    assert.equal($('#november-update-heading').length, 1);
-    assert.match($('section[aria-labelledby="november-update-heading"]').text(), /61%.+38%.+1%/);
-    assert.deepEqual($('#strength-table tbody tr').toArray().map(el => $(el).find('td').toArray().map(td => $(td).text())), [['0%', '2%', '19%', '79%', '100%'], ['3%', '18%', '44%', '35%', '100%']]);
+    assert.match($('#strength-table caption').text(), /December 2026.*dated reference/);
+    assert.equal($('#strength-table tbody tr').length, 3);
+    assert.equal($('#december-update-heading').length, 1);
+    assert.match($('section[aria-labelledby="december-update-heading"]').text(), /58%.+41%.+1%/);
+    assert.match($('section[aria-labelledby="december-update-heading"]').text(), /51%.+44%.+5%/);
+    assert.deepEqual($('#strength-table tbody tr').toArray().map(el => $(el).find('td').toArray().map(td => $(td).text())), [['0%', '0%', '4%', '96%', '100%'], ['0%', '1%', '22%', '77%', '100%'], ['1%', '18%', '49%', '32%', '100%']]);
 
   }
   if (path === '/impacts/california-snow-vs-rain/') {
@@ -300,7 +301,7 @@ for (const entry of sitemapXml('url').toArray()) {
 }
 for (const path of paths) {
   const entry = sitemapXml('url').filter((_, element) => sitemapXml(element).find('loc').text() === host + path);
-  const expected = ['/', '/historical/'].includes(path) ? '2026-12-04' : readingCases.some(item => item.path === path) || ['/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-12-01' : '2026-11-13';
+  const expected = ['/forecast/', '/forecast/when-will-it-end/'].includes(path) ? '2026-12-12' : ['/', '/historical/'].includes(path) ? '2026-12-04' : readingCases.some(item => item.path === path) || ['/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-12-01' : '2026-11-13';
   assert.equal(entry.find('lastmod').text(), expected, path);
 }
 const missing = await request('/missing-page-check/');
@@ -325,6 +326,9 @@ assert.match(await rangeRecord.text(), /DJF,1.59,1.85,2.00,2.28,2.56,2.71,2.97/)
 const preserved = await fetch(host + '/references/cpc-november-2026.txt');
 assert.equal(preserved.status,200);
 assert.match(await preserved.text(), /DJF 2026–27,0,2,19,79,100/);
+const preservedDec = await fetch(host + '/references/cpc-december-2026.txt');
+assert.equal(preservedDec.status,200);
+assert.match(await preservedDec.text(), /DJF 2026–27,0,1,22,77,100/);
 const winterRecord = await request('/references/winter-update-2026-11-21.txt');
 assert.equal(winterRecord.status, 200);
 assert.match(await winterRecord.text(), /Next scheduled seasonal issue: December 17, 2026/);

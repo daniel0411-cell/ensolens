@@ -128,7 +128,7 @@ export function parseForecast(html: string, source = urls.forecast, now = new Da
   dateNotFuture(`${issue}-01`, now);
   requireValue($.text().includes('Relative Oceanic') && $.text().includes('1991'), 'Forecast index or baseline changed');
   const rows: Probability[] = [];
-  $('#probabilities-table tr').each((_, tr) => {
+  $('#probabilities-table, #enso-archives-table').first().find('tr').each((_, tr) => {
     const cells = $(tr).find('td');
     if (!cells.length) return;
     const season = clean($(tr).find('th abbr').clone().children().remove().end().text());

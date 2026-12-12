@@ -26,6 +26,9 @@ test('forecast targets preserve their center year across December and January', 
   assert.equal(seasonLabel(result.rows[0]), 'NDJ 2026-27');
   assert.equal(seasonLabel(result.rows[1]), 'DJF 2026-27');
   assert.equal(previousIssue('2027-01'), '2026-12');
+  const archived = parseForecast(forecastFixture().replace('id="probabilities-table"', 'id="enso-archives-table"'), undefined, new Date('2026-12-20'));
+  assert.equal(archived.issue, '2026-12');
+  assert.equal(archived.rows.length, 9);
   assert.throws(() => parseForecast(forecastFixture().replace('<td>10</td>', '<td></td>'), undefined, new Date('2026-12-20')), /probability/);
   assert.throws(() => parseForecast(forecastFixture().replace('<td>70</td>', '<td>90</td>'), undefined, new Date('2026-12-20')), /sum/);
   assert.throws(() => parseForecast(forecastFixture(), undefined, new Date('2026-10-20')), /future/);

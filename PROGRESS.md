@@ -1,6 +1,15 @@
 # ENSOLens Delivery Status
 
-Updated: 2026-12-04 (Asia/Shanghai)
+Updated: 2026-12-12 (Asia/Shanghai)
+
+## December CPC strength, commentary & archive parser fix — December 12 (released)
+
+- Owner approved Plan A following a full-site and December 10 NOAA CPC audit. Verified primary December 10 CPC ENSO Diagnostics Discussion, December 2026 Strength Probabilities, December 2026 Phase Probabilities, and December 2026 RONI Outlook percentiles directly from NOAA CPC. Preserved verified values and excerpts in `public/references/cpc-december-2026.txt` while retaining `public/references/cpc-november-2026.txt` and `public/references/roni-ranges-november-2026.txt`.
+- Updated `/forecast/` (`1cf0d35`): replaced the stale November strength reference with the December 2026 3-row table (NDJ 2026–27: 0/0/4/96/100; DJF 2026–27: 0/1/22/77/100; JFM 2027: 1/18/49/32/100), updated the dated CPC commentary to December 10 (strong-to-very strong >81% through JFM 2027; RONI ≥ +2.5°C odds trimmed from ~60% to 1 in 4 in NDJ; neutral leading AMJ 58% / MJJ 72% before La Niña reaches 51% in JAS 2027; next discussion January 14, 2027), and added a December median note (+2.20°C) beside the preserved November teaching visual. Updated `/forecast/when-will-it-end/` to dynamically report both the first neutral-leading season and the first La Niña-leading season across the spring predictability barrier. Advanced sitemap `lastmod` to `2026-12-12` only for `/forecast/` and `/forecast/when-will-it-end/`.
+- Runtime fix (`f2af8b2`): during the local release gate, discovered that NOAA's RONI probability archive pages use `#enso-archives-table` rather than `#probabilities-table`, causing cold-start/archive fallback fetches of the prior issue to return null and disable `#compare-forecast`. Updated `parseForecast` in `src/lib/enso.ts` to support both `#probabilities-table` and `#enso-archives-table`, with regression coverage in `tests/enso.test.mjs`.
+- Complete `npm run deploy` gate passed on `f2af8b2`: Astro check (87 files; 0 errors, 0 warnings, 2 pre-existing FAQ icon hints), all 26 unit tests, 21 registered image assets, build, real local Worker scheduled NOAA refresh/KV persistence, RSS, shared UI (320/390/768/1440px), topic navigation, December maps, 20 reading cases, full 1440/390 browser suites, and retained-data failure path. No separate independent reviewer participated in this release.
+- Actual Cloudflare version: `5729c767-9d87-4a43-b838-71ab4ca0d24a`; deployment: `0659823a-0fcf-4da9-aa85-d7e57f364f23`, created December 12 at 21:38:17 Asia/Shanghai (13:38:17 UTC), 100% traffic, confirmed by Wrangler output. Custom domains (`ensolens.com`, `www.ensolens.com`), six-hour schedule, `INDEXING_ENABLED=true`, and `CONTACT_ENABLED=false` retained.
+- Post-release `ENSOLENS_EXPECT_INDEXING=true node scripts/verify-production.mjs` passed all 25 routes, December strength/commentary assertions, both November and December reference records (HTTP 200), sitemap dates, RSS, canonical/indexing/robots, 404, redirects, and live source health (`discussion: 2026-12-10`, `nextDiscussion: 2027-01-14`, `weekly: 2026-12-02`, `roni: 2026-11-30`, `forecast: 2026-12`). No GSC/Bing measurement or search-ranking gain is claimed.
 
 ## Twenty further content directions — December 4 (research only)
 

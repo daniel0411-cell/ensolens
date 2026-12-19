@@ -37,7 +37,7 @@ const questions = [
       <h2 id="wpc-snowfall-reading-heading">How to read WPC probabilistic snowfall maps before a trip</h2>
       <p class="body-copy">Within 6 to 72 hours of a storm, the <a href="https://www.wpc.ncep.noaa.gov/Prob_Precip/" target="_blank" rel="noreferrer">NWS/WPC Probabilistic Precipitation Portal</a> publishes event-scale snowfall probabilities (including sleet, excluding freezing-rain ice). Readers frequently confuse the official expected snowfall with the higher “High End” map or with a threshold-exceedance percentage:</p>
       <div class="table-container" role="region" aria-label="Comparing WPC probabilistic snowfall products" tabindex="0">
-        <table class="data-table dwr-example">
+        <table class="data-table guide-comparison-table">
           <caption>Event-scale snowfall products on the NWS/WPC portal (6–72-hour windows)</caption>
           <thead><tr><th scope="col">WPC map or label</th><th scope="col">What it measures</th><th scope="col">Common misreading to avoid</th></tr></thead>
           <tbody>
@@ -64,7 +64,7 @@ const questions = [
         <h3>Is 150% of median the 150th percentile?</h3>
         <p class="body-copy">No. <a href="https://www.nrcs.usda.gov/resources/data-and-reports/snow-and-climate-monitoring-predefined-reports-and-maps" target="_blank" rel="noreferrer">USDA NRCS monitoring reports</a> publish “percent of 1991–2020 median” and “percentile relative to the period of record (POR)” as separate products with different scales and reference years:</p>
         <div class="table-container" role="region" aria-label="Comparing NRCS percent of median and period-of-record percentile" tabindex="0">
-          <table class="data-table dwr-example">
+          <table class="data-table guide-comparison-table">
             <caption>Two separate NRCS SWE statistics—do not mix their scales</caption>
             <thead><tr><th scope="col">NRCS SWE product</th><th scope="col">Scale &amp; bounds</th><th scope="col">Reference period</th><th scope="col">What it answers</th></tr></thead>
             <tbody>
@@ -110,9 +110,9 @@ const questions = [
 <style>
   h2[id] { scroll-margin-top:110px; }
   #california-outlook-heading { scroll-margin-top: 110px; }
-  .dwr-example { width: 100%; min-width: 0; text-align: left; }
+  .dwr-example, .guide-comparison-table { width: 100%; min-width: 0; text-align: left; }
   .dwr-example th:first-child { white-space: nowrap; }
-  .dwr-example caption { padding: 12px; text-align: left; }
-  .dwr-example th, .dwr-example td { padding: 12px 10px; }
+  .dwr-example caption, .guide-comparison-table caption { padding: 12px; text-align: left; }
+  .dwr-example th, .dwr-example td, .guide-comparison-table th, .guide-comparison-table td { padding: 12px 10px; }
   #california-january-heading, #wpc-snowfall-reading-heading, #swe-median-vs-percentile-heading, #dwr-report-heading, #station-basin-heading, #swe-worked-example-heading, #swe-percent-heading, #atmospheric-river-heading { scroll-margin-top: 100px; }
 </style>

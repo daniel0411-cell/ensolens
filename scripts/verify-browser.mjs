@@ -278,7 +278,7 @@ try {
       }
       if (path === '/winter-outlook/') {
         const maps = page.locator('.outlook-maps img');
-        assert.equal(await maps.count(), 4);
+        assert.equal(await maps.count(), 8);
         for (const map of await maps.all()) {
           await map.scrollIntoViewIfNeeded();
           await map.evaluate(image => image.decode());

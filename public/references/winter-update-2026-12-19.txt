@@ -1,0 +1,71 @@
+ENSOLens source record — checked December 19, 2026 (Asia/Shanghai)
+This record preserves verified source extracts, map checksums and product definitions;
+it is not an official NOAA, NRCS or WPC bulletin.
+
+1. NOAA CPC Seasonal Outlook Discussion (JFM 2027)
+URL: https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus05.html
+Header: 830 AM EST Thu Dec 17 2026; forecaster Dan Collins.
+Target: January–February–March (JFM) 2027; reference period 1991–2020.
+Next scheduled seasonal issue: January 21, 2027.
+Summary extracts:
+- Temperature: above-normal favored across most of Alaska (excluding western Mainland and
+  Aleutians), much of the northwestern CONUS, immediate Pacific coast of California, the
+  northern tier and northeastern CONUS reaching southward to the Central Mississippi and
+  Tennessee Valleys (highest odds in upper Great Lakes and parts of the Northeast); leans
+  slightly toward below-normal in parts of the Southwest and near-normal in parts of the
+  Southeast.
+- Precipitation: above-normal likely for a substantial area of the western CONUS from much
+  of Oregon and California eastward into much of the Central and Southern Plains, plus the
+  central and eastern Gulf Coast and most of the Eastern Seaboard; below-normal favored for
+  the Northern Rockies, northern High Plains, parts of the upper Great Lakes, and most of
+  Mainland Alaska (excluding northwest/southern coasts; wetter favored in southeastern
+  Mainland coast and Southeast Alaska).
+- Original maps (3300×2550, unaltered NOAA CPC government forecast maps):
+  - https://www.cpc.ncep.noaa.gov/products/predictions/long_range/lead01/off01_temp.gif
+    Saved: /images/outlooks/2027-01/jfm-temperature.gif
+    SHA256: d4ed1b558c8250858acb02648f3d4b3793ff29b98b020924e12be313d76410a6
+  - https://www.cpc.ncep.noaa.gov/products/predictions/long_range/lead01/off01_prcp.gif
+    Saved: /images/outlooks/2027-01/jfm-precipitation.gif
+    SHA256: 7bf9a57831df758d949f27b7f5cb170babe1e63298aca9d3d013dc1cc916f7bb
+
+2. NOAA CPC Monthly Outlook Discussion (January 2027)
+URL: https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html
+Header: 830 AM EST Thu Dec 17 2026; forecaster Johnna Infanti.
+Target: January 2027; reference period 1991–2020.
+Next scheduled updated monthly outlook for January: December 31, 2026.
+Summary extracts:
+- MJO/ENSO: RMM index forecasts indicate a weakening MJO signal with high uncertainty over
+  the next few weeks; El Niño is expected to be the dominant influence on January
+  temperature and precipitation.
+- Temperature: strong agreement on above-normal across the northern tier of CONUS (extending
+  into much of the West Coast, Ohio Valley and Middle Atlantic) and southern/eastern Alaska;
+  Equal Chances (EC) across much of the southern tier due to tool disagreement (uncalibrated
+  models vs calibrated/consolidated guidance and MLR).
+- Precipitation: above-normal broadly favored across the southern tier and East Coast,
+  peaking at 70–80% along the Southeast Coast and Florida (60–70% coastal Southeast and
+  Mid-Atlantic) and a broad 50–60% over California and adjacent Southwest; below-normal
+  favored from the Northern Rockies across the Northern Plains into northwestern Upper
+  Mississippi Valley and most of Mainland Alaska; EC across the Great Lakes into Ohio and
+  Tennessee Valleys due to model uncertainty.
+- Original 0.5-month maps (3300×2550, unaltered NOAA CPC government forecast maps):
+  - https://www.cpc.ncep.noaa.gov/products/predictions/long_range/lead14/off14_temp.gif
+    Saved: /images/outlooks/2027-01/january-temperature.gif
+    SHA256: af10ba98be4b087953bd4beac5ecddfcb4ca205fd5fff4e8ee5db5ff38b1d13e
+  - https://www.cpc.ncep.noaa.gov/products/predictions/long_range/lead14/off14_prcp.gif
+    Saved: /images/outlooks/2027-01/january-precipitation.gif
+    SHA256: d7262adf59b4546231b6bf9844b844c27b806ecc9761fb93ddb3a5d5a5b6cffa
+
+3. Winter product-reading definitions (verified Dec 4 & Dec 19, 2026)
+- USDA NRCS Snow & Climate Monitoring Predefined Reports and Maps:
+  https://www.nrcs.usda.gov/resources/data-and-reports/snow-and-climate-monitoring-predefined-reports-and-maps
+  Lists SWE percent of 1991–2020 median separately from percentile relative to period of record (POR).
+- NWS/WPC Probabilistic Precipitation Portal:
+  https://www.wpc.ncep.noaa.gov/Prob_Precip/
+  Distinguishes Expected Amount (official NWS forecast), High End (1 in 10 chance of higher
+  amounts), Low End (9 in 10 chance of higher amounts), threshold exceedance options, and
+  6–72-hour accumulation windows.
+- WPC Excessive Rainfall Outlook (ERO):
+  https://www.wpc.ncep.noaa.gov/qpf/excessive_rainfall_outlook_ero.php
+  Defines the probability that rainfall will exceed flash-flood guidance within 40 km (25 miles)
+  of a point over a specific forecast day. Distinct from CPC seasonal precipitation terciles
+  and local NWS Flash Flood Warnings.

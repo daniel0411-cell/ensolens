@@ -146,10 +146,18 @@ for (const path of paths) {
 
   }
   if (path === '/impacts/california-snow-vs-rain/') {
+    assert.equal($('#california-january-heading').length, 1);
+    assert.equal($('#wpc-snowfall-reading-heading').length, 1);
+    assert.equal($('#swe-median-vs-percentile-heading').length, 1);
     assert.equal($('#snow-water-visual').length, 1);
     assert.equal($('#snow-water-visual .swe-water').length, 2);
     assert.match($('#snow-water-visual').text(), /57%/);
     assert.match($('#snow-water-visual').text(), /38%/);
+  }
+  if (path === '/winter-outlook/') {
+    assert.equal($('#january-jfm-update-heading').length, 1);
+    assert.equal($('#ero-comparison-heading').length, 1);
+    assert.equal($('a[href="/references/winter-update-2026-12-19.txt"]').length, 1);
   }
   if (path === '/faq/') {
     assert.match($('#enso-frequency').text(), /two to seven years/);
@@ -301,7 +309,7 @@ for (const entry of sitemapXml('url').toArray()) {
 }
 for (const path of paths) {
   const entry = sitemapXml('url').filter((_, element) => sitemapXml(element).find('loc').text() === host + path);
-  const expected = ['/forecast/', '/forecast/when-will-it-end/'].includes(path) ? '2026-12-12' : ['/', '/historical/'].includes(path) ? '2026-12-04' : readingCases.some(item => item.path === path) || ['/impacts/california-snow-vs-rain/','/impacts/pacific-northwest-winter/'].includes(path) ? '2026-12-01' : '2026-11-13';
+  const expected = ['/winter-outlook/', '/impacts/', '/impacts/california-snow-vs-rain/', '/impacts/pacific-northwest-winter/'].includes(path) ? '2026-12-19' : ['/forecast/', '/forecast/when-will-it-end/'].includes(path) ? '2026-12-12' : ['/', '/historical/'].includes(path) ? '2026-12-04' : readingCases.some(item => item.path === path) ? '2026-12-01' : '2026-11-13';
   assert.equal(entry.find('lastmod').text(), expected, path);
 }
 const missing = await request('/missing-page-check/');
@@ -332,6 +340,9 @@ assert.match(await preservedDec.text(), /DJF 2026–27,0,1,22,77,100/);
 const winterRecord = await request('/references/winter-update-2026-11-21.txt');
 assert.equal(winterRecord.status, 200);
 assert.match(await winterRecord.text(), /Next scheduled seasonal issue: December 17, 2026/);
+const winterDec19Record = await request('/references/winter-update-2026-12-19.txt');
+assert.equal(winterDec19Record.status, 200);
+assert.match(await winterDec19Record.text(), /830 AM EST Thu Dec 17 2026/);
 
 const worked = await request('/references/worked-examples-2026-11-19.txt');
 assert.equal(worked.status, 200);

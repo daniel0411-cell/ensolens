@@ -18,7 +18,7 @@ export const teaching: Record<string, Teaching> = {
 export const sectionEvidence: Record<string, number[][]> = {
  'kelvin-waves-and-enso':[[0],[0],[0],[0],[0]],
  'soi-vs-ocean-indices':[[0,1],[0,1],[0],[0,1]],
- 'nino-regions-explained':[[0],[1],[0],[0,1],[0]],
+ 'nino-regions-explained':[[0],[1],[0],[0,1],[0],[2,3]],
  'enso-and-climate-change':[[0,2],[1,2],[0,2],[0,1]],
  'marine-heatwaves-vs-el-nino':[[0,1],[0],[0],[0]],
  'el-nino-and-drought-recovery':[[1],[0],[0,1],[2],[3,4],[0],[5],[5,6]],

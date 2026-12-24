@@ -1,0 +1,34 @@
+ENSOLens source record — checked December 24, 2026 (Asia/Shanghai)
+This record preserves verified observations and primary product definitions;
+it is not an official NOAA or USDA NRCS bulletin.
+
+1. NOAA CPC Weekly Niño-Region SST Anomalies (dated spatial gradient example)
+URL: https://www.cpc.ncep.noaa.gov/data/indices/wksst9120.for
+Checked: December 24, 2026; reference climatology: 1991–2020.
+Week centered 09DEC2026:
+  Niño 1+2: SST 29.0°C, Anomaly +6.4°C
+  Niño 3:   SST 29.9°C, Anomaly +4.8°C
+  Niño 3.4: SST 30.2°C, Anomaly +3.6°C
+  Niño 4:   SST 29.9°C, Anomaly +1.4°C
+Week centered 16DEC2026:
+  Niño 1+2: SST 28.8°C, Anomaly +6.0°C (-0.4°C week-over-week)
+  Niño 3:   SST 30.1°C, Anomaly +4.9°C (+0.1°C week-over-week)
+  Niño 3.4: SST 30.2°C, Anomaly +3.6°C ( 0.0°C week-over-week)
+  Niño 4:   SST 29.9°C, Anomaly +1.4°C ( 0.0°C week-over-week)
+Interpretation limit: a single flat week in Niño 3.4 or a one-week dip in Niño 1+2
+does not establish an event peak, phase transition or regional winter outcome.
+
+2. NOAA PSL ENSO Diversity Research Summary
+URL: https://psl.noaa.gov/news/2015/072815.html
+Posted: July 28, 2015; summarizes Capotondi et al. (2015), "Understanding ENSO Diversity",
+Bulletin of the American Meteorological Society (BAMS), DOI 10.1175/BAMS-D-13-00117.1.
+Use: explains that eastern-Pacific and central-Pacific ENSO patterns lie along a continuum
+rather than two rigid types. Historical research summary, not a 2026 classification.
+
+3. USDA NRCS Snow & Climate Monitoring Predefined Reports and Maps
+URL: https://www.nrcs.usda.gov/resources/data-and-reports/snow-and-climate-monitoring-predefined-reports-and-maps
+Checked: December 4 & December 24, 2026.
+Use: lists separate Water Year accumulated precipitation vs. current SWE series and
+Month-to-Date (MTD) vs. Water-Year-to-Date (WYTD; October 1–September 30) precipitation
+products. A mismatch between accumulated precipitation and SWE alone does not prove
+rain-versus-melt attribution without supporting temperature or storm observations.

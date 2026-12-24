@@ -92,10 +92,10 @@ for (const path of paths) {
   }
   if (path === '/impacts/' || path === '/impacts/pacific-northwest-winter/' || path === '/forecast/enso-neutral/') {
     assert.equal($('h1').length, 1);
-    assert.match($('.eyebrow').first().text(), path === '/forecast/enso-neutral/' ? /DECEMBER 1, 2026/ : path === '/impacts/pacific-northwest-winter/' ? /DECEMBER 1, 2026/ : /DECEMBER 1, 2026/);
+    assert.match($('.eyebrow').first().text(), path === '/forecast/enso-neutral/' ? /DECEMBER 1, 2026/ : /DECEMBER 19, 2026/);
     for (const element of $('main a[href^="/"]').toArray()) {
       const target = $(element).attr('href').split('#')[0];
-      assert.ok(paths.includes(target) || target.startsWith('/images/') || ['/references/winter-reading-2026-11-30.txt', '/references/december-update-2026-12-01.txt'].includes(target), path + ' has an unknown internal destination: ' + target);
+      assert.ok(paths.includes(target) || target.startsWith('/images/') || ['/references/winter-reading-2026-11-30.txt', '/references/december-update-2026-12-01.txt', '/references/winter-update-2026-12-19.txt'].includes(target), path + ' has an unknown internal destination: ' + target);
     }
     for (const element of $('main img').toArray()) {
       const asset = await request($(element).attr('src'));
@@ -226,7 +226,7 @@ for (const path of paths) {
   if (path === '/winter-outlook/') {
     for (const id of ['monthly-seasonal-heading','winter-verification-heading']) assert.equal($('#' + id).length, 1);
     assert.equal($('#november-changes-heading').length, 1);
-    assert.match($('.eyebrow').first().text(), /CPC ISSUE NOVEMBER 19, 2026/);
+    assert.match($('.eyebrow').first().text(), /CPC ISSUE DECEMBER 17, 2026/);
     assert.equal($('.outlook-maps img[src^="/images/outlooks/2026-11/"]').length, 2);
     assert.equal($('#forecast-horizon-heading').length, 1);
     assert.equal($('#winter-variability-heading').length, 1);
@@ -236,9 +236,10 @@ for (const path of paths) {
     for (const product of ['WK34', '610day', '814day', '30day']) {
       assert.equal($('a[href="https://www.cpc.ncep.noaa.gov/products/predictions/' + product + '/"]').length, 1);
     }
-    assert.equal($('.outlook-maps img').length, 4);
+    assert.equal($('.outlook-maps img').length, 8);
     assert.equal($('#december-update-heading').length, 1);
     assert.equal($('.outlook-maps img[src^="/images/outlooks/2026-12/"]').length, 2);
+    assert.equal($('.outlook-maps img[src^="/images/outlooks/2027-01/"]').length, 4);
     for (const image of $('.outlook-maps img').toArray()) {
       const asset = await request($(image).attr('src'));
       assert.equal(asset.status, 200);

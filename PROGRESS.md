@@ -1,6 +1,13 @@
 # ENSOLens Delivery Status
 
-Updated: 2026-12-04 (Asia/Shanghai)
+Updated: 2026-12-30 (Asia/Shanghai)
+
+## Archive parser fix, copyright rollover & anti-spam guardrails — December 30
+
+- Fixed NOAA archive probability parsing in `src/lib/enso.ts` (`#enso-archives-table` fallback alongside `#probabilities-table`) with regression coverage in `tests/enso.test.mjs`, resolving `Previous issue` remaining disabled when fetching archived monthly CPC probability pages.
+- Updated `src/layouts/Layout.astro` footer copyright to roll forward dynamically from 2026 across calendar years.
+- Added `Search quality and anti-spam boundaries` to `EDITORIAL.md` following Google's December 2026 spam and core updates.
+- Ran `npm run verify` (87 files type check 0 errors, 27 unit tests, 21 registered image checks, server build) and `npm run test:browser` (real Worker NOAA refresh/KV persistence, 20 diagram sources, image/RSS/shared-UI/topic/December/20-case suites at 320/390/768/1440px, and failure-path checks); all passed.
 
 ## Twenty further content directions — December 4 (research only)
 

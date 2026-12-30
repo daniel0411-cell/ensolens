@@ -7,6 +7,8 @@ import { pageImage, imageObject, type PageImage } from '../lib/images';
 interface Props { title: string; description?: string; active?: string; extraSchema?: Record<string, unknown>; image?: PageImage }
 const { title, description = 'A clearer view of ENSO. Explore ocean conditions, seasonal probabilities, and the science behind El Niño and La Niña.', active = 'overview', extraSchema = {} } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const currentYear = new Date().getUTCFullYear();
+const copyrightYear = currentYear > 2026 ? `2026–${currentYear}` : '2026';
 const indexable = indexingAllowed(Astro.url.hostname, env.INDEXING_ENABLED) && (Astro.response.status ?? 200) < 400;
 const image = (Astro.response.status ?? 200) < 400 ? (Astro.props.image ?? pageImage(Astro.url.pathname)) : undefined;
 const imageUrl = image ? new URL(image.src, 'https://ensolens.com').href : undefined;
@@ -58,7 +60,7 @@ const links = [
       <nav id="mobile-navigation" class="mobile-navigation" aria-label="Mobile navigation" hidden>{links.map(([key, href, label]) => <a href={href} class:list={{ active: active === key }} aria-current={Astro.url.pathname === href ? 'page' : undefined}>{label}<ArrowRight size={15} /></a>)}</nav>
     </header>
     <main><slot /></main>
-    <footer class="site-footer"><div class="footer-inner"><div><a class="brand footer-brand" href="/"><Globe2 size={20} /><span>ENSO<span class="brand-light">Lens</span><span class="brand-dot">.</span></span></a><p>Climate context. A little clearer.</p></div><div class="footer-note">Independent project. Not affiliated with NOAA.<br />Seasonal tendencies are not local weather forecasts.</div><div class="footer-links"><a href="/learn/">ENSO learning library</a><a href="/historical/">Historical analogs</a><a href="/faq/">FAQ</a><a href="/methodology/">Sources & methods <ArrowUpRight size={13} /></a><a href="/rss.xml">RSS feed</a><a href="/about/">About & contact</a><a href="/privacy/">Privacy</a><span>© 2026 ENSOLens</span></div></div></footer>
+    <footer class="site-footer"><div class="footer-inner"><div><a class="brand footer-brand" href="/"><Globe2 size={20} /><span>ENSO<span class="brand-light">Lens</span><span class="brand-dot">.</span></span></a><p>Climate context. A little clearer.</p></div><div class="footer-note">Independent project. Not affiliated with NOAA.<br />Seasonal tendencies are not local weather forecasts.</div><div class="footer-links"><a href="/learn/">ENSO learning library</a><a href="/historical/">Historical analogs</a><a href="/faq/">FAQ</a><a href="/methodology/">Sources & methods <ArrowUpRight size={13} /></a><a href="/rss.xml">RSS feed</a><a href="/about/">About & contact</a><a href="/privacy/">Privacy</a><span>© {copyrightYear} ENSOLens</span></div></div></footer>
     <script>
       const toggle = document.querySelector<HTMLButtonElement>('.mobile-menu');
       const menu = document.querySelector<HTMLElement>('#mobile-navigation');

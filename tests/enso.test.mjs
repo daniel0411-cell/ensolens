@@ -71,3 +71,10 @@ test('KV writes preserve image and forecast revisions before publishing the snap
   const broken = { async put(key) { if (key.startsWith('map:')) throw new Error('KV unavailable'); } };
   await assert.rejects(persistSnapshot(broken, seed, null), /KV unavailable/);
 });
+
+test('archived probability pages using #enso-archives-table parse cleanly', () => {
+  const archiveHtml = forecastFixture().replace('id="probabilities-table"', 'id="enso-archives-table"');
+  const result = parseForecast(archiveHtml, undefined, new Date('2026-12-20'));
+  assert.equal(result.issue, '2026-12');
+  assert.equal(result.rows.length, 9);
+});

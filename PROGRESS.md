@@ -2,6 +2,17 @@
 
 Updated: 2026-12-31 (Asia/Shanghai)
 
+## Search console audit & metadata CTR refinement — December 31 (released)
+
+- Inspected live Google Search Console (`sc-domain:ensolens.com`) and Bing Webmaster Tools (`https://ensolens.com/`) in the in-app browser with no settings modified or URLs submitted:
+  - **GSC (28 days, `2026-12-02`–`2026-12-29`)**: 54 clicks, 6,626 impressions, 0.8% avg CTR, 11.8 avg position; `2026-12-01`–`2026-12-15` vs `2026-11-16`–`2026-11-30`: 28 vs 19 clicks, 4,052 vs 3,004 impressions, 0.7% vs 0.6% CTR. Indexed pages: 31 (last updated `2026-12-28`); sitemap `Success` (25 discovered, last read `2026-12-27`).
+  - **Bing (30 days, `2026-12-01`–`2026-12-30`)**: 6 clicks, 366 impressions, 1.64% avg CTR; 24 indexed pages (0 errors, 0 warnings); sitemap `Success` (25 discovered, last crawled `2026-12-29`).
+  - Identified high-impression, low-CTR bottlenecks on `/forecast/when-will-it-end/` (508 imp, 1 click, pos 10.5), `/impacts/` (458 imp, 0 clicks, pos 14.9; concluding the Nov 17 title experiment), `/learn/nino-regions-explained/` (204 imp, 1 click, pos 6.6), `/` (1,636 imp, 17 clicks, pos 9.6), and `/forecast/` (2,241 imp, 23 clicks, pos 11.6).
+- Refined titles and/or meta descriptions across those five pages (`9adb889`) to surface live interactive utility, 2026–27 probabilities, and schematic comparisons without keyword stuffing or fake freshness. Preserved all `sitemap.xml.ts` `lastmod` dates and `guides.ts` `modified` dates unchanged per `EDITORIAL.md` metadata-only rule.
+- Complete `npm run deploy` gate passed on `9adb889`: Astro check (87 files; 0 errors, 0 warnings, 2 pre-existing FAQ icon hints), all 27 unit tests, 21 registered image assets, build, real local Worker scheduled NOAA refresh/KV persistence, RSS, shared UI (320/390/768/1440px), reading updates, topic navigation, December archive maps, 20 reading cases, and full 1440/390 browser suites. No separate independent reviewer participated in this release.
+- Actual Cloudflare version: `cbd49b0e-beb6-49fa-bd51-786384a2777f`; deployment: `5f511d5f-ea4b-4606-9b54-88a1a786724a`, created December 31 at 20:44:27 Asia/Shanghai (12:44:27 UTC), 100% traffic, confirmed by Wrangler output. Custom domains (`ensolens.com`, `www.ensolens.com`), six-hour schedule, `INDEXING_ENABLED=true`, and `CONTACT_ENABLED=false` retained.
+- Post-release `ENSOLENS_EXPECT_INDEXING=true node scripts/verify-production.mjs` passed all 25 routes, sitemap dates, RSS, canonical/indexing/robots, 404, redirects, and live source health (`discussion: 2026-12-10`, `nextDiscussion: 2027-01-14`, `weekly: 2026-12-23`, `roni: 2026-11-30`, `forecast: 2026-12`). No future CTR or ranking gain is claimed prior to subsequent measurement.
+
 ## Niño spatial continuum & Northwest NRCS reading guides — December 31 (released)
 
 - Deployed the December 24 evergreen utility additions (`3fee724`) along with browser-test synchronization fixes (`f654300`, `0970062`) after owner approval.

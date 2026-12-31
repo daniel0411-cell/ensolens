@@ -59,6 +59,16 @@ Do not manufacture a weekly article when sources or interpretation have not mate
 
 Google's documentation update log, checked November 26, 2026, states FAQ rich results stopped appearing May 7, 2026 (May 8 entry): https://developers.google.com/search/updates?hl=en . Maintain useful visible FAQs and matching markup; do not promise Google FAQ dropdown results or expand content to obtain them. Recheck current search documentation before future structured-data proposals.
 
+## Search quality and anti-spam boundaries
+
+Avoid practices targeted by Google Search spam policies (scaled content abuse, scraping without added value, doorway abuse, misleading functionality, and schema mismatches):
+
+- **No scaled or template-swapped pages**: Do not generate city, state, or per-year archive URLs by swapping place names or dates into a shared template.
+- **Consolidate before creating new URLs**: Fold recurring long-tail questions into existing hub pages unless a new topic requires distinct data views or tools.
+- **Add utility beyond official source text**: Never publish pages that merely mirror NOAA/CPC prose or a bare table. Pair official numbers with comparison logic, interactive controls, CSV exports, or explicit methodology boundaries.
+- **Match titles, tools, and schema to visible reality**: Titles, meta descriptions, and JSON-LD structured data must reflect actual visible content and working controls. Do not use hidden SEO text blocks or overclaim deterministic local weather predictions.
+- **Prune or merge thin pages**: If GSC or review identifies thin or near-duplicate URLs, consolidate and remove them rather than rewriting titles repeatedly during algorithm updates.
+
 ## Release
 
 When a page's main content changes meaningfully, update its known editorial date in `src/pages/sitemap.xml.ts`. Omit dates without a verified record. A deploy, review without changes or successful source check is not a content modification; do not reset every URL to today's date.

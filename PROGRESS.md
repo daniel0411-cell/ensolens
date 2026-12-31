@@ -29,6 +29,13 @@ Updated: 2026-12-31 (Asia/Shanghai)
 - Actual Cloudflare version: `5729c767-9d87-4a43-b838-71ab4ca0d24a`; deployment: `0659823a-0fcf-4da9-aa85-d7e57f364f23`, created December 12 at 21:38:17 Asia/Shanghai (13:38:17 UTC), 100% traffic, confirmed by Wrangler output. Custom domains (`ensolens.com`, `www.ensolens.com`), six-hour schedule, `INDEXING_ENABLED=true`, and `CONTACT_ENABLED=false` retained.
 - Post-release `ENSOLENS_EXPECT_INDEXING=true node scripts/verify-production.mjs` passed all 25 routes, December strength/commentary assertions, both November and December reference records (HTTP 200), sitemap dates, RSS, canonical/indexing/robots, 404, redirects, and live source health (`discussion: 2026-12-10`, `nextDiscussion: 2027-01-14`, `weekly: 2026-12-02`, `roni: 2026-11-30`, `forecast: 2026-12`). No GSC/Bing measurement or search-ranking gain is claimed.
 
+## Archive parser fix, copyright rollover & anti-spam guardrails — December 30
+
+- Fixed NOAA archive probability parsing in `src/lib/enso.ts` (`#enso-archives-table` fallback alongside `#probabilities-table`) with regression coverage in `tests/enso.test.mjs`, resolving `Previous issue` remaining disabled when fetching archived monthly CPC probability pages.
+- Updated `src/layouts/Layout.astro` footer copyright to roll forward dynamically from 2026 across calendar years.
+- Added `Search quality and anti-spam boundaries` to `EDITORIAL.md` following Google's December 2026 spam and core updates.
+- Ran `npm run verify` (87 files type check 0 errors, 27 unit tests, 21 registered image checks, server build) and `npm run test:browser` (real Worker NOAA refresh/KV persistence, 20 diagram sources, image/RSS/shared-UI/topic/December/20-case suites at 320/390/768/1440px, and failure-path checks); all passed.
+
 ## Twenty further content directions — December 4 (research only)
 
 - Audited existing coverage against the December 1 twenty-page upgrade and released December 4 SON work. Saved exactly twenty scoped opportunities in `CONTENT-BACKLOG-2026-12-04.md`, with existing coverage, incremental reader value, targets, evidence gates, useful materials and effort estimates. Seven connected snow/AR/product-reading questions form the suggested first batch; unverified mechanisms, future official releases and evidence-led search/navigation work are separately labeled.

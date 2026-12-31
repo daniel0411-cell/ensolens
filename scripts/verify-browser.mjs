@@ -263,13 +263,12 @@ try {
           await img.evaluate(el => el.decode());
           assert.equal(await img.evaluate(el => el.complete && el.naturalWidth > 100 && Math.abs(Number(([...el.parentElement.querySelectorAll('source')].find(s=>s.media&&matchMedia(s.media).matches)||el).getAttribute('width')) / Number(([...el.parentElement.querySelectorAll('source')].find(s=>s.media&&matchMedia(s.media).matches)||el).getAttribute('height')) - el.naturalWidth / el.naturalHeight) < 0.005), true, 'Guide image must decode and reserve its actual aspect ratio');
         }
-        const table = page.locator('.probability-table-wrap');
-        if (await table.count()) {
+        for (const table of await page.locator('.probability-table-wrap').all()) {
           await table.focus();
           const needsScroll = await table.evaluate(el => el.scrollWidth > el.clientWidth);
           if (needsScroll) {
             await page.keyboard.press('ArrowRight');
-            await page.waitForFunction(() => document.querySelector('.probability-table-wrap').scrollLeft > 0);
+            await page.waitForFunction(el => el.scrollLeft > 0, await table.elementHandle());
           }
         }
         await page.evaluate(() => window.scrollTo(0, 0));

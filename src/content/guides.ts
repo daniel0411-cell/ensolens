@@ -66,7 +66,7 @@ export const guides: Guide[] = [
   {
     published: '2026-11-12', modified: '2026-12-24', reviewed: '2026-12-24', sourcesChecked: '2026-11-12',
     slug: 'nino-regions-explained', title: 'Niño 1+2, 3, 3.4 and 4: which Pacific region matters?', category: 'Reading indicators',
-    description: 'Locate the four Niño sea-temperature regions and learn why coastal warming, a basin-wide ENSO assessment and regional impacts are different questions.',
+    description: 'Compare Niño 1+2, 3, 3.4 and 4 boundaries on a schematic map, see why coastal warming differs from basin-wide ENSO, and read east–west Pacific gradients.',
     answer: 'The Niño regions sample different parts of the tropical Pacific. Niño 3.4 is central to ENSO monitoring, while the far-eastern Niño 1+2 region is closer to Peru and Ecuador. A large anomaly in one box does not describe the whole basin.',
     decisionTitle: 'Use this guide when two Niño-region headlines tell different stories', decisionBody: 'Write down each box and baseline before comparing values. A coastal Niño 1+2 anomaly, central-Pacific Niño 3.4 value and western Niño 4 value answer different geographic questions.',
     sections: [

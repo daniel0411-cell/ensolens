@@ -1,6 +1,16 @@
 # ENSOLens Delivery Status
 
-Updated: 2026-12-19 (Asia/Shanghai)
+Updated: 2026-12-31 (Asia/Shanghai)
+
+## Niño spatial continuum & Northwest NRCS reading guides — December 31 (released)
+
+- Deployed the December 24 evergreen utility additions (`3fee724`) along with browser-test synchronization fixes (`f654300`, `0970062`) after owner approval.
+- `/learn/nino-regions-explained/`: added the NOAA PSL ENSO spatial continuum explanation (Capotondi et al. 2015 summary) and a dated December 16, 2026 four-box gradient example (`+6.0°C` Niño 1+2, `+4.9°C` Niño 3, `+3.6°C` Niño 3.4, `+1.4°C` Niño 4), with source record preserved in `public/references/nino-diversity-and-nrcs-2026-12-24.txt`.
+- `/impacts/pacific-northwest-winter/`: added two USDA NRCS report-reading tables—Accumulated Precipitation vs. Current SWE on a matched date, and Month-to-Date (MTD) vs. Water-Year-to-Date (WYTD) precipitation windows. Sitemap `lastmod` advanced to `2026-12-24` only for `/learn/nino-regions-explained/` and `/impacts/pacific-northwest-winter/`.
+- Complete `npm run deploy` gate passed on `0970062`: Astro check (87 files; 0 errors, 0 warnings, 2 pre-existing FAQ icon hints), all 26 unit tests, 21 registered image assets, build, real local Worker scheduled NOAA refresh/KV persistence, RSS, shared UI (320/390/768/1440px), reading updates, topic navigation, December archive maps, 20 reading cases, and full 1440/390 browser suites (checking all `.probability-table-wrap` scroll regions). No separate independent reviewer participated in this release.
+- Actual Cloudflare version: `5e34ccc8-0038-4bd4-a8d4-00092dfc0cef`; deployment: `f47c6477-c510-476e-9233-2ce1c9135e44`, created December 31 at 14:33:04 Asia/Shanghai (06:33:04 UTC), 100% traffic, confirmed by Wrangler output. Custom domains (`ensolens.com`, `www.ensolens.com`), six-hour schedule, `INDEXING_ENABLED=true`, and `CONTACT_ENABLED=false` retained.
+- Post-release `ENSOLENS_EXPECT_INDEXING=true node scripts/verify-production.mjs` passed all 25 routes, December 24 reference record (HTTP 200), sitemap dates, RSS, canonical/indexing/robots, 404, redirects, and live source health (`discussion: 2026-12-10`, `nextDiscussion: 2027-01-14`, `weekly: 2026-12-23`, `roni: 2026-11-30`, `forecast: 2026-12`).
+- Also checked NOAA CPC `fxus07.html` on December 31 at 14:21 Asia/Shanghai (~01:21 EST): the December 31 updated January 2027 monthly outlook had not yet been issued (header remained `830 AM EST Thu Dec 17 2026`), so no unverified January revision was added. No GSC/Bing measurement or search-ranking gain is claimed.
 
 ## December 17 Jan/JFM 2027 outlooks & winter product-reading guides — December 19 (released)
 

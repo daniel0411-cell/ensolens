@@ -1,6 +1,17 @@
 # ENSOLens Delivery Status
 
-Updated: 2026-12-31 (Asia/Shanghai)
+Updated: 2027-01-02 (Asia/Shanghai)
+
+## December 31 updated January 2027 outlook — January 2, 2027 (released)
+
+- **Scope**: Synced NOAA CPC's **December 31, 2026 Updated January 2027 Monthly Outlook** (`fxus07.html`, issued `300 PM EST Thu Dec 31 2026`, forecaster Johnna Infanti) across `/winter-outlook/`, `/impacts/`, `/impacts/california-snow-vs-rain/`, and `/impacts/pacific-northwest-winter/` (`06c1223`).
+- **Official Maps & Source Record**:
+  - Downloaded unaltered 3300×2550 `GIF89a` maps to `public/images/outlooks/2027-01-rev/january-temperature.gif` (`288,411` bytes, SHA256 `1bf495ce46d53fdb692768e3be5b471615ae21cd577001770928d54f33b4ea03`) and `january-precipitation.gif` (`335,737` bytes, SHA256 `b718143662c7eec95a511839d23f971c295f344bd402142d264b800149fe2814`).
+  - Archived dated source extract at `public/references/january-update-2027-01-02.txt` and advanced `sitemap.xml` `lastmod` to `2027-01-02` strictly on the 4 substantively edited routes while preserving the Dec 31 SEO title/meta baseline and earlier Dec 17 / Nov 30 / Nov 19 archives.
+- **Verification & Deployment**:
+  - `npm run deploy` passed `npm run check` (0 errors, 0 warnings), `npm test` (27/27 unit tests), `npm run test:images` (21 registered assets, 18 page mappings), `npm run build`, and `npm run test:browser` (including all 8 winter 3300×2550 maps).
+  - Deployed to Cloudflare Workers as Version ID `70920009-3b8f-427a-87ed-a19a735b0fcb`, Deployment ID `11b6955b-df4c-4839-b69a-c842afc472a0` (100% traffic at `2027-01-02 09:46:55 Asia/Shanghai`).
+  - `ENSOLENS_EXPECT_INDEXING=true node scripts/verify-production.mjs` passed all 25 live routes, RSS, health, robots, sitemap, 404, canonical redirects, and dated source records.
 
 ## Search console audit & metadata CTR refinement — December 31 (released)
 

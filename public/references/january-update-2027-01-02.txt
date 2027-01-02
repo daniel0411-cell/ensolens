@@ -1,0 +1,45 @@
+ENSOLens source record — checked January 2, 2027 (Asia/Shanghai)
+This record preserves verified source extracts and map checksums for CPC's
+December 31, 2026 Updated Monthly Outlook for January 2027; it is not an
+official NOAA bulletin.
+
+NOAA CPC Monthly Outlook Discussion (Updated January 2027)
+URL: https://www.cpc.ncep.noaa.gov/products/predictions/long_range/fxus07.html
+Header: 300 PM EST Thu Dec 31 2026; forecaster Johnna Infanti.
+Target: January 2027; reference period 1991–2020.
+Next scheduled monthly outlook (for February 2027): Thu January 21, 2027.
+
+Summary extracts:
+- Drivers: El Niño remains the dominant influence over CONUS, overshadowing MJO
+  spread. Amplified, persistent mid-level troughing over the northeastern Pacific
+  is forecast through the 6–10 Day and Week-2 periods, supporting a prolonged
+  period of active weather along the West Coast.
+- Precipitation changes vs. Dec 17 initial issue:
+  - West Coast (biggest change): 7-day QPF places southern California and southern
+    Nevada toward the monthly upper tercile, raising above-normal January odds to
+    80–90% there and at least 60% across the remainder of California (decreasing
+    northward and eastward).
+  - Southeast & Mid-Atlantic: wet odds decreased relative to the Dec 17 initial
+    issue (now more muted than the West Coast).
+  - Great Lakes: slight tilt toward below-normal precipitation introduced.
+  - Northern & Central Plains: increased odds (50–60% above-normal in part of the
+    Plains) tied to early-January QPF; slight below-normal tilt in Montana.
+- Temperature changes vs. Dec 17 initial issue:
+  - Coverage of above-normal temperatures expanded: 70–80% added over the Great
+    Lakes, broader 60–70% across the northern tier.
+  - Immediate West Coast favors above-normal (warm coastal SSTs), while inland
+    West Coast shifts to Equal Chances (EC) where troughing and precipitation may
+    cool temperatures.
+  - Weak tilt toward below-normal introduced over northwestern Alaska.
+
+Original unaltered maps (3300×2550, NOAA CPC government forecast maps):
+- https://www.cpc.ncep.noaa.gov/products/predictions/30day/off15_temp.gif
+  Saved: /images/outlooks/2027-01-rev/january-temperature.gif
+  SHA256: 1bf495ce46d53fdb692768e3be5b471615ae21cd577001770928d54f33b4ea03
+- https://www.cpc.ncep.noaa.gov/products/predictions/30day/off15_prcp.gif
+  Saved: /images/outlooks/2027-01-rev/january-precipitation.gif
+  SHA256: b718143662c7eec95a511839d23f971c295f344bd402142d264b800149fe2814
+
+Note: The December 17, 2026 seasonal outlook for JFM 2027 remains separate in
+/images/outlooks/2027-01/jfm-{temperature,precipitation}.gif and
+/references/winter-update-2026-12-19.txt (next seasonal issue Jan 21, 2027).

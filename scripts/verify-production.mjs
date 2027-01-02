@@ -92,10 +92,10 @@ for (const path of paths) {
   }
   if (path === '/impacts/' || path === '/impacts/pacific-northwest-winter/' || path === '/forecast/enso-neutral/') {
     assert.equal($('h1').length, 1);
-    assert.match($('.eyebrow').first().text(), path === '/forecast/enso-neutral/' ? /DECEMBER 1, 2026/ : path === '/impacts/pacific-northwest-winter/' ? /DECEMBER 24, 2026/ : /DECEMBER 19, 2026/);
+    assert.match($('.eyebrow').first().text(), path === '/forecast/enso-neutral/' ? /DECEMBER 1, 2026/ : /JANUARY 2, 2027/);
     for (const element of $('main a[href^="/"]').toArray()) {
       const target = $(element).attr('href').split('#')[0];
-      assert.ok(paths.includes(target) || target.startsWith('/images/') || ['/references/winter-reading-2026-11-30.txt', '/references/december-update-2026-12-01.txt', '/references/winter-update-2026-12-19.txt', '/references/nino-diversity-and-nrcs-2026-12-24.txt'].includes(target), path + ' has an unknown internal destination: ' + target);
+      assert.ok(paths.includes(target) || target.startsWith('/images/') || ['/references/winter-reading-2026-11-30.txt', '/references/december-update-2026-12-01.txt', '/references/winter-update-2026-12-19.txt', '/references/nino-diversity-and-nrcs-2026-12-24.txt', '/references/january-update-2027-01-02.txt'].includes(target), path + ' has an unknown internal destination: ' + target);
     }
     for (const element of $('main img').toArray()) {
       const asset = await request($(element).attr('src'));
@@ -230,7 +230,7 @@ for (const path of paths) {
   if (path === '/winter-outlook/') {
     for (const id of ['monthly-seasonal-heading','winter-verification-heading']) assert.equal($('#' + id).length, 1);
     assert.equal($('#november-changes-heading').length, 1);
-    assert.match($('.eyebrow').first().text(), /CPC ISSUE DECEMBER 17, 2026/);
+    assert.match($('.eyebrow').first().text(), /CPC MONTHLY DEC 31 · SEASONAL DEC 17/);
     assert.equal($('.outlook-maps img[src^="/images/outlooks/2026-11/"]').length, 2);
     assert.equal($('#forecast-horizon-heading').length, 1);
     assert.equal($('#winter-variability-heading').length, 1);
@@ -243,7 +243,8 @@ for (const path of paths) {
     assert.equal($('.outlook-maps img').length, 8);
     assert.equal($('#december-update-heading').length, 1);
     assert.equal($('.outlook-maps img[src^="/images/outlooks/2026-12/"]').length, 2);
-    assert.equal($('.outlook-maps img[src^="/images/outlooks/2027-01/"]').length, 4);
+    assert.equal($('.outlook-maps img[src^="/images/outlooks/2027-01/"]').length, 2);
+    assert.equal($('.outlook-maps img[src^="/images/outlooks/2027-01-rev/"]').length, 2);
     for (const image of $('.outlook-maps img').toArray()) {
       const asset = await request($(image).attr('src'));
       assert.equal(asset.status, 200);
@@ -314,7 +315,7 @@ for (const entry of sitemapXml('url').toArray()) {
 }
 for (const path of paths) {
   const entry = sitemapXml('url').filter((_, element) => sitemapXml(element).find('loc').text() === host + path);
-  const expected = ['/learn/nino-regions-explained/', '/impacts/pacific-northwest-winter/'].includes(path) ? '2026-12-24' : ['/winter-outlook/', '/impacts/', '/impacts/california-snow-vs-rain/'].includes(path) ? '2026-12-19' : ['/forecast/', '/forecast/when-will-it-end/'].includes(path) ? '2026-12-12' : ['/', '/historical/'].includes(path) ? '2026-12-04' : readingCases.some(item => item.path === path) ? '2026-12-01' : '2026-11-13';
+  const expected = ['/winter-outlook/', '/impacts/', '/impacts/california-snow-vs-rain/', '/impacts/pacific-northwest-winter/'].includes(path) ? '2027-01-02' : path === '/learn/nino-regions-explained/' ? '2026-12-24' : ['/forecast/', '/forecast/when-will-it-end/'].includes(path) ? '2026-12-12' : ['/', '/historical/'].includes(path) ? '2026-12-04' : readingCases.some(item => item.path === path) ? '2026-12-01' : '2026-11-13';
   assert.equal(entry.find('lastmod').text(), expected, path);
 }
 const missing = await request('/missing-page-check/');
@@ -351,6 +352,9 @@ assert.match(await winterDec19Record.text(), /830 AM EST Thu Dec 17 2026/);
 const dec24Record = await request('/references/nino-diversity-and-nrcs-2026-12-24.txt');
 assert.equal(dec24Record.status, 200);
 assert.match(await dec24Record.text(), /Week centered 16DEC2026/);
+const janRevRecord = await request('/references/january-update-2027-01-02.txt');
+assert.equal(janRevRecord.status, 200);
+assert.match(await janRevRecord.text(), /300 PM EST Thu Dec 31 2026/);
 
 const worked = await request('/references/worked-examples-2026-11-19.txt');
 assert.equal(worked.status, 200);
